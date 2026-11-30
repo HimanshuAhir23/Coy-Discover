@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}
+.touch-pan-y { touch-action: pan-y; }
+.card-rubber-spring { transition: transform 0.45s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.3s ease; }
+.card-flying-dismiss { transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease; }
+@media (prefers-reduced-motion: reduce) {
+  .card-rubber-spring, .card-flying-dismiss { transition: opacity 0.2s ease !important; transform: none !important; }
+}
+</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-primary": "#ffb3b5", "surface-tint": "#b1293c", "surface": "#fcf9f8", "surface-variant": "#e4e2e1", "inverse-on-surface": "#f3f0ef", "on-secondary-fixed": "#1e1b18", "surface-container-high": "#eae7e7", "on-primary": "#ffffff", "on-error-container": "#93000a", "on-surface": "#1b1c1c", "surface-dim": "#dcd9d9", "primary-container": "#d04050", "surface-container-highest": "#e4e2e1", "on-surface-variant": "#594141", "surface-bright": "#fcf9f8", "surface-container": "#f0eded", "on-secondary-fixed-variant": "#4a4642", "error": "#ba1a1a", "outline-variant": "#e0bfbf", "on-background": "#1b1c1c", "surface-container-low": "#f6f3f2", "tertiary-fixed-dim": "#4edea3", "on-tertiary-fixed": "#002113", "on-primary-container": "#fffbff", "background": "#fcf9f8", "on-error": "#ffffff", "on-secondary": "#ffffff", "tertiary-container": "#00855b", "error-container": "#ffdad6", "on-primary-fixed": "#40000b", "on-secondary-container": "#66625d", "tertiary": "#006947", "primary": "#ae263a", "on-primary-fixed-variant": "#8f0b27", "surface-container-lowest": "#ffffff", "on-tertiary": "#ffffff", "secondary-container": "#e5dfd9", "on-tertiary-fixed-variant": "#005236", "on-tertiary-container": "#f5fff6", "outline": "#8c7070", "secondary-fixed-dim": "#cbc5c0", "primary-fixed-dim": "#ffb3b5", "primary-fixed": "#ffdada", "inverse-surface": "#303030", "secondary-fixed": "#e8e1dc", "tertiary-fixed": "#6ffbbe", "secondary": "#625e59" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-xl": "2.25rem", "margin-md": "2rem", "space-lg": "1.5rem", "space-md": "1rem", "margin": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "margin-lg": "3rem", "gutter-md": "1.5rem", "gutter-lg": "2rem", "gutter": "1rem" }, "fontFamily": { "body-sm": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "label-lg": ["Inter"], "headline-xl-mobile": ["Plus Jakarta Sans"], "label-md": ["Inter"], "headline-xl": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"] }, "fontSize": { "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "500" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-xl-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><aside class="fixed left-0 top-0 h-full w-[260px] bg-surface-container-low z-50 flex flex-col justify-between p-space-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col gap-space-lg"><div class="flex items-center justify-between px-space-xs pt-space-xs"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center shadow-[0_4px_16px_rgba(174,38,58,0.25)]"><span class="material-symbols-outlined text-on-primary text-xl">favorite</span></div><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Coy</span></div><span class="font-label-sm text-label-sm text-primary bg-primary-fixed px-space-sm py-0.5 rounded-full">Discover</span></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary text-on-primary font-headline-sm shadow-[0_4px_16px_rgba(174,38,58,0.2)]"><a class="flex items-center justify-between px-space-md py-space-sm rounded-DEFAULT font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="home" href="#"><span>Home</span></a><a aria-current="page" class="flex items-center justify-between px-space-md py-space-sm rounded-DEFAULT transition-all bg-primary text-on-primary font-headline-sm shadow-[0_4px_16px_rgba(174,38,58,0.2)]" data-path="discover" href="#"><span>Discover</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-DEFAULT font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="matches" href="#"><span>Matches</span><span class="bg-primary-container text-on-primary-container font-label-sm text-label-sm px-2 py-0.5 rounded-full">4</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-DEFAULT font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="saved-sparks" href="#"><span>Saved Sparks</span></a></nav></div><div class="flex flex-col gap-space-md"><div class="bg-surface-container-lowest p-space-sm rounded-DEFAULT shadow-[0_2px_8px_rgba(37,37,37,0.03)] flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider px-space-xs">Controls</span><div class="flex items-center justify-between px-space-xs font-label-sm text-label-sm text-on-surface-variant"><span class="flex items-center gap-1"><kbd class="bg-surface-container px-1.5 py-0.5 rounded text-on-surface font-label-sm">←</kbd> Pass</span><span class="flex items-center gap-1"><kbd class="bg-surface-container px-1.5 py-0.5 rounded text-on-surface font-label-sm">→</kbd> Like</span><span class="flex items-center gap-1"><kbd class="bg-surface-container px-1.5 py-0.5 rounded text-on-surface font-label-sm">␣</kbd> Expand</span></div></div><div class="p-space-sm rounded-DEFAULT bg-surface-container-lowest shadow-[0_2px_12px_rgba(184,150,137,0.08)] flex items-center justify-between"><a class="flex items-center gap-space-sm min-w-0" data-path="profile-preview" href="#"><div class="relative flex-shrink-0"><img alt="Profile" class="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrDcBgw5wP7jHXMUvLVNbB8nHY5lolEOH-8UymDtTbCssqx0uLFZnXfRpHqyJ_abQUxi7IQzBVfUPz1Pso6swuLNwY9ZBLgeMCF7iOoW0GQ93sJpeWGGDTGdTp2EJBAn8jbhBY7c7sEdK3R02z4qaHmtnQw5ojHDkVU0Hdsjo-Dnp3RJBiAcVhfukwBla2j3tQRS14vfKfAJQKE58eHqoAn2vEFO78tZTiXlJ6BxkVrGkA"/><div class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-tertiary rounded-full ring-2 ring-surface-container-lowest flex items-center justify-center"><span class="material-symbols-outlined text-[9px] text-on-tertiary">check</span></div></div><div class="flex flex-col min-w-0"><span class="font-label-lg text-label-lg text-on-surface truncate">Kabir</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Indore · 90% ready</span></div></a><a class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-lg">settings</span></a></div></div></aside><div class="pl-[260px]"><header class="fixed top-0 left-[260px] right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40"><div class="h-16 w-full px-gutter-lg flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="flex items-center gap-1.5 bg-surface-container-low px-space-md py-1.5 rounded-full shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><span class="material-symbols-outlined text-primary text-base">location_on</span><span class="font-label-md text-label-md text-on-surface">Indore · 25 km</span></div></div><div class="flex items-center gap-space-sm"><button class="flex items-center gap-1.5 bg-surface-container-low hover:bg-surface-container px-space-md py-1.5 rounded-full font-label-md text-label-md text-on-surface transition-colors shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><span class="material-symbols-outlined text-base">tune</span><span>Filters</span></button><button class="relative w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface transition-colors shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><span class="material-symbols-outlined text-lg">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary"></span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-fixed" src="https://lh3.googleusercontent.com/aida/ALJJyrDcBgw5wP7jHXMUvLVNbB8nHY5lolEOH-8UymDtTbCssqx0uLFZnXfRpHqyJ_abQUxi7IQzBVfUPz1Pso6swuLNwY9ZBLgeMCF7iOoW0GQ93sJpeWGGDTGdTp2EJBAn8jbhBY7c7sEdK3R02z4qaHmtnQw5ojHDkVU0Hdsjo-Dnp3RJBiAcVhfukwBla2j3tQRS14vfKfAJQKE58eHqoAn2vEFO78tZTiXlJ6BxkVrGkA"/></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="max-w-[1280px] mx-auto w-full px-gutter-md py-space-md lg:py-space-lg flex flex-col lg:flex-row gap-space-xl items-start justify-center">
+<!-- Left Context / Editorial Spark Sidebar -->
+<div class="hidden xl:flex flex-col w-[300px] shrink-0 gap-space-lg sticky top-24">
+<!-- Session Curated Signal -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col gap-space-sm relative overflow-hidden">
+<div class="absolute -top-10 -right-10 w-28 h-28 bg-primary/5 rounded-full pointer-events-none"></div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold">Discovery Radar</span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-tertiary bg-tertiary-fixed/30 px-2 py-0.5 rounded-full">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span> Live in Old Palasia
+          </span>
+</div>
+<p class="font-headline-sm text-headline-sm text-on-surface">Curated Batch</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Profile 3 of 18 today. Aligned on cinema, quiet cafes, and Sunday morning strolls.</p>
+<div class="pt-space-xs flex items-center gap-2">
+<div class="flex-1 bg-surface-container h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[42%] rounded-full transition-all duration-500"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">42% match affinity</span>
+</div>
+</div>
+<!-- Mutual Vibrations Card -->
+<div class="bg-surface-container-low p-space-md rounded-lg flex flex-col gap-space-sm">
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-label-lg text-label-lg">Shared Sparks</span>
+</div>
+<div class="flex flex-col gap-2 pt-1">
+<div class="flex items-center gap-2.5 p-2 rounded-DEFAULT bg-surface-container-lowest/80 text-on-surface">
+<span class="material-symbols-outlined text-base text-primary">local_cafe</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md truncate">Café Hopping</span>
+<span class="font-body-sm text-label-sm text-on-surface-variant">Frequent spot: The Coffee House</span>
+</div>
+</div>
+<div class="flex items-center gap-2.5 p-2 rounded-DEFAULT bg-surface-container-lowest/80 text-on-surface">
+<span class="material-symbols-outlined text-base text-primary">movie_filter</span>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md truncate">Indie Documentaries</span>
+<span class="font-body-sm text-label-sm text-on-surface-variant">Both saved 3 identical titles</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Safety & Ethics Note -->
+<div class="px-space-sm flex items-center gap-3 text-on-surface-variant">
+<span class="material-symbols-outlined text-lg text-tertiary">verified_user</span>
+<p class="font-body-sm text-label-sm leading-tight">Ananya's photo presence is authenticated with verified biometrics.</p>
+</div>
+</div>
+<!-- Central Center Stage Discovery Deck (Fixed ideal portrait width 480px) -->
+<div class="w-full max-w-[490px] mx-auto flex flex-col items-center">
+<!-- Profile Card Stack Wrapper -->
+<div class="relative w-full">
+<!-- Underneath Reveal / Next Profile Placeholder Card -->
+<div class="absolute inset-0 bg-surface-container-lowest rounded-lg shadow-md border border-outline-variant/30 overflow-hidden scale-[0.96] translate-y-3 pointer-events-none opacity-80 select-none z-0" id="next-deck-card">
+<div class="w-full h-80 bg-surface-container-high relative overflow-hidden flex items-center justify-center">
+<div class="flex flex-col items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-4xl text-primary animate-pulse">style</span>
+<span class="font-headline-sm text-headline-sm">Next profile ready</span>
+</div>
+</div>
+<div class="p-space-lg flex flex-col gap-3">
+<div class="h-6 bg-surface-container-low rounded-full w-2/3"></div>
+<div class="h-4 bg-surface-container-low rounded-full w-4/5"></div>
+</div>
+</div>
+<!-- Profile Card Container (Interactive Draggable Deck) -->
+<div class="w-full bg-surface-container-lowest rounded-lg shadow-xl overflow-hidden touch-pan-y relative z-10 cursor-grab active:cursor-grabbing select-none will-change-transform" id="active-profile-card">
+<!-- Dynamic Reaction Overlay Badges -->
+<div class="absolute top-12 right-7 z-30 pointer-events-none border-4 border-emerald-500 text-emerald-600 bg-surface-container-lowest/90 backdrop-blur-md px-5 py-2 rounded-xl font-headline-lg font-extrabold uppercase tracking-widest -rotate-12 shadow-2xl opacity-0 transform scale-75 transition-opacity" id="badge-like">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span>LIKE</span>
+</div>
+</div>
+<div class="absolute top-12 left-7 z-30 pointer-events-none border-4 border-primary text-primary bg-surface-container-lowest/90 backdrop-blur-md px-5 py-2 rounded-xl font-headline-lg font-extrabold uppercase tracking-widest rotate-12 shadow-2xl opacity-0 transform scale-75 transition-opacity" id="badge-pass">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-3xl font-bold">close</span>
+<span>PASS</span>
+</div>
+</div>
+<!-- Drag Handle Indicator Hint -->
+<div class="absolute top-2 left-1/2 -translate-x-1/2 w-12 h-1 rounded-full bg-surface-container-lowest/60 z-20 pointer-events-none"></div>
+<!-- Hero Photography Area -->
+<div class="relative w-full aspect-[4/5] bg-surface-container-high overflow-hidden select-none group pointer-events-none">
+<img class="w-full h-full object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.02] pointer-events-none" data-alt="A warm, vibrant photograph of Ananya, a 22-year-old Indian woman laughing authentically at a sunlit rustic wooden café table. She has shoulder-length soft wavy brunette hair, glowing skin, wearing a ribbed terracotta knit sweater and subtle gold hoop earrings, holding an iced cardamom latte with a glass straw. Sunbeams stream through a brick wall coffee house window behind her creating a warm porcelain and amber ambiance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKRfo-9fIfNFnIZ4TZYelK5UPaHfr6iuqGkE0JGUsDolxQXZ742GZZ2O2etNWw67SPzYGeD46ZfAPF7CL1yirNMbXJjo3a8hGe7ITLwHoCdKbHdM9i6e6KCPm6hTypDefZZ2ZFiKWMYQJRbOwA6q9ltXQob4qAul8zMowc92au8QxLaydLlohfuG2n7-4aHT7CGcX3eGi8TDLTsqQ7eP2F6vZseQW-pXNvvdDD3PP-"/>
+<!-- Story Scrim Gradient Over Top & Bottom -->
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/20 to-transparent pointer-events-none"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-on-surface/40 via-transparent to-transparent h-24 pointer-events-none"></div>
+<!-- Top Media Pagination Indicators -->
+<div class="absolute top-3 left-4 right-4 flex items-center gap-1.5 z-10">
+<div class="h-1 flex-1 bg-surface-container-lowest rounded-full shadow-sm"></div>
+<div class="h-1 flex-1 bg-surface-container-lowest/40 rounded-full shadow-sm"></div>
+<div class="h-1 flex-1 bg-surface-container-lowest/40 rounded-full shadow-sm"></div>
+<div class="h-1 flex-1 bg-surface-container-lowest/40 rounded-full shadow-sm"></div>
+</div>
+<!-- Glassmorphic Badges Bar -->
+<div class="absolute top-7 left-4 right-4 flex items-center justify-between z-10">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/80 backdrop-blur-md shadow-sm">
+<span class="material-symbols-outlined text-tertiary text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold tracking-wide">Photo Verified</span>
+</div>
+<div class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-on-surface/60 backdrop-blur-md text-surface-container-lowest text-label-sm font-label-sm">
+<span class="material-symbols-outlined text-xs">near_me</span>
+<span>2 km away</span>
+</div>
+</div>
+<!-- Lower Photo Gradient Content -->
+<div class="absolute bottom-4 left-5 right-5 z-10 flex flex-col gap-1 text-on-primary">
+<div class="flex items-baseline gap-2.5">
+<h1 class="font-headline-lg text-headline-lg font-bold tracking-tight text-on-primary drop-shadow-sm">Ananya, 22</h1>
+<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-tertiary text-on-tertiary">
+<span class="material-symbols-outlined text-xs">check</span>
+</span>
+</div>
+<div class="flex items-center gap-2 text-surface-container-highest/90 font-label-md text-label-md">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">location_city</span> Indore · Old Palasia</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">palette</span> Colorist &amp; Stylist</span>
+</div>
+</div>
+</div>
+<!-- Scrollable Profile Content Section -->
+<div class="p-space-lg flex flex-col gap-space-lg bg-surface-container-lowest select-none">
+<!-- Editorial Bio Prompt Section -->
+<div class="flex flex-col gap-space-xs p-space-md rounded-DEFAULT bg-surface-container-low shadow-[0_1px_4px_rgba(37,37,37,0.03)]">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-base">format_quote</span>
+<span class="font-label-sm text-label-sm uppercase tracking-wider font-semibold">The Vibe</span>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface font-medium leading-relaxed">
+              "Film enthusiast &amp; weekend baker. Let's debate Wes Anderson color palettes over iced cardamom lattes."
+            </p>
+</div>
+<!-- Badges & Interests Cluster -->
+<div class="flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">Interests &amp; Obsessions</span>
+<div class="flex flex-wrap gap-2">
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-md text-label-md shadow-sm">
+<span class="material-symbols-outlined text-base">coffee</span> Artisan Coffee
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-base">theater_comedy</span> Indie Documentaries
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-base">potted_plant</span> Balcony Gardening
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-base">music_note</span> Film Scores
+              </span>
+<span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container text-on-surface font-label-md text-label-md">
+<span class="material-symbols-outlined text-base">auto_stories</span> Contemporary Fiction
+              </span>
+</div>
+</div>
+<!-- Editorial Prompt Card 2 -->
+<div class="flex flex-col gap-space-xs p-space-md rounded-DEFAULT bg-surface-container-low shadow-[0_1px_4px_rgba(37,37,37,0.03)]">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold">A non-negotiable</span>
+<p class="font-headline-sm text-headline-sm text-on-surface font-semibold leading-snug">
+              Kind to waitstaff and loves spontaneous city walks at twilight.
+            </p>
+</div>
+<!-- Secondary Candid Snapshot -->
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">Frames of Indore</span>
+<div class="relative w-full h-64 rounded-DEFAULT overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover pointer-events-none" data-alt="A cinematic medium shot of a serene sunlit bakery table with fresh sourdough cinnamon scrolls, an open vintage sketchbook with botanical ink illustrations, and a warm ceramic mug sitting in natural golden light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeNATk605RAppHH7NZH-dnvrDXE1Iw5eUqm6Tle85cdT26vG6oqcisfaTndLGngrNTpZYz4EeeKCnx7g4dYv1s_a8kyHAxX-Ruu6HJb3BEWDHrdfd1AL36-VhuzEe5vZ1mkXI_pR5PXOdmXO23qpkhIpMPogBEHjqJ6M7bOU8_hKsGE2_sN9JqVC-rLFi_UJ-9bF_Jp5-996acy7HKDKK6xtVb2SXpuxxPCw7lvaRg"/>
+<div class="absolute bottom-3 left-3 bg-surface-container-lowest/80 backdrop-blur-md px-3 py-1 rounded-full text-label-sm font-label-sm text-on-surface shadow-sm">
+                Sunday morning dough tests 🥐
+              </div>
+</div>
+</div>
+<!-- Deep Cut Q&A -->
+<div class="flex flex-col gap-space-xs p-space-md rounded-DEFAULT bg-surface-container-low shadow-[0_1px_4px_rgba(37,37,37,0.03)]">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-wider font-semibold">My simple pleasures</span>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+              Finding secondhand Penguin classics with previous owners' margin notes still legible, and the aroma of roasted chicory right before the rain starts.
+            </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Tactile Floating Action Deck -->
+<div class="sticky bottom-6 mt-space-lg w-full max-w-[440px] px-space-md py-space-sm rounded-full bg-surface-container-lowest/90 backdrop-blur-xl shadow-xl flex items-center justify-between z-30 transition-transform">
+<!-- Undo / History -->
+<button class="w-11 h-11 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant transition-all hover:scale-105 active:scale-95" id="btn-undo" title="Rewind previous card">
+<span class="material-symbols-outlined text-xl">replay</span>
+</button>
+<!-- Pass Action -->
+<button class="w-14 h-14 rounded-full bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-secondary transition-all hover:scale-105 active:scale-90 shadow-sm group" id="btn-pass" title="Pass (Left Arrow or Drag Left)">
+<span class="material-symbols-outlined text-2xl group-hover:rotate-12 transition-transform">close</span>
+</button>
+<!-- Super Spark Action -->
+<button class="w-12 h-12 rounded-full bg-secondary-fixed hover:bg-secondary-fixed-dim flex items-center justify-center text-on-secondary-fixed transition-all hover:scale-110 active:scale-90 shadow-sm" id="btn-super" title="Send a Spark">
+<span class="material-symbols-outlined text-2xl text-primary" style="font-variation-settings: 'FILL' 1;">star</span>
+</button>
+<!-- Like Action (Heart with chromatic aura) -->
+<button class="w-16 h-16 rounded-full bg-primary hover:bg-primary-container text-on-primary flex items-center justify-center transition-all hover:scale-105 active:scale-90 shadow-[0_8px_24px_rgba(174,38,58,0.38)]" id="btn-like" title="Like (Right Arrow or Drag Right)">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<!-- Profile Details toggle / Chat starter -->
+<button class="w-11 h-11 rounded-full bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-primary transition-all hover:scale-105 active:scale-95" id="btn-chat-prompt" title="Leave a Compliment">
+<span class="material-symbols-outlined text-xl">chat_bubble</span>
+</button>
+</div>
+<!-- Keyboard Shortcut Helper Indicator -->
+<div class="mt-2 mb-space-lg flex items-center justify-center gap-3 text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1.5"><kbd class="bg-surface-container-high px-2 py-0.5 rounded text-on-surface font-semibold shadow-xs">←</kbd> Pass</span>
+<span class="text-outline-variant">•</span>
+<span class="flex items-center gap-1.5"><kbd class="bg-surface-container-high px-2 py-0.5 rounded text-on-surface font-semibold shadow-xs">→</kbd> Like</span>
+<span class="text-outline-variant">•</span>
+<span class="flex items-center gap-1.5"><kbd class="bg-surface-container-high px-2 py-0.5 rounded text-on-surface font-semibold shadow-xs">↑</kbd> Compliment</span>
+</div>
+</div>
+<!-- Right Auxiliary Interactive Panel (Quick Compliment / Conversation Spark) -->
+<div class="hidden lg:flex flex-col w-[320px] shrink-0 gap-space-lg sticky top-24">
+<!-- Quick Spark Drawer -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-on-surface">Send a Compliment</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Break the ice directly by reacting to Ananya's answers before matching.</p>
+<div class="flex flex-col gap-2">
+<button class="w-full text-left p-space-sm rounded-DEFAULT bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-primary font-semibold">Reply to Wes Anderson debate</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">"The Grand Budapest color grade is unmatched..."</span>
+</button>
+<button class="w-full text-left p-space-sm rounded-DEFAULT bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col gap-1">
+<span class="font-label-sm text-label-sm text-primary font-semibold">Reply to Cardamom Latte</span>
+<span class="font-body-sm text-body-sm text-on-surface truncate">"Have you tried the brew at Sarafa Bazar?"</span>
+</button>
+</div>
+<div class="relative mt-1">
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant/60 font-body-sm text-body-sm px-3.5 py-2.5 rounded-DEFAULT focus:outline-none focus:ring-2 focus:ring-primary/20" id="custom-icebreaker" placeholder="Write something charming..." type="text"/>
+<button class="absolute right-1.5 top-1.5 bottom-1.5 px-3 rounded bg-primary text-on-primary font-label-sm text-label-sm font-semibold flex items-center justify-center hover:bg-primary-container transition-colors" id="send-spark-btn">
+            Send
+          </button>
+</div>
+</div>
+<!-- Astrological & Lifestyle Vibe Snapshot -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col gap-space-sm">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">Key Essentials</span>
+<div class="grid grid-cols-2 gap-2 pt-1 font-label-md text-label-md">
+<div class="p-2.5 rounded-DEFAULT bg-surface-container-low flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-base">straighten</span>
+<span class="text-on-surface">5' 6" (167 cm)</span>
+</div>
+<div class="p-2.5 rounded-DEFAULT bg-surface-container-low flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-base">nightlight</span>
+<span class="text-on-surface">Cancer ♋</span>
+</div>
+<div class="p-2.5 rounded-DEFAULT bg-surface-container-low flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-base">school</span>
+<span class="text-on-surface">NIFT Alum</span>
+</div>
+<div class="p-2.5 rounded-DEFAULT bg-surface-container-low flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-base">wine_bar</span>
+<span class="text-on-surface">Socially</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Feedback Pill Notification Overlay -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 bg-on-surface text-surface-container-lowest px-5 py-2.5 rounded-full font-label-lg text-label-lg shadow-2xl opacity-0 pointer-events-none transition-all duration-300 z-50 flex items-center gap-2" id="action-toast">
+<span class="material-symbols-outlined text-primary text-xl" id="action-toast-icon">favorite</span>
+<span id="action-toast-text">Liked Ananya</span>
+</div>
+<script>
+    (function initDiscoverCard() {
+      const card = document.getElementById('active-profile-card');
+      const badgeLike = document.getElementById('badge-like');
+      const badgePass = document.getElementById('badge-pass');
+      const toast = document.getElementById('action-toast');
+      const toastText = document.getElementById('action-toast-text');
+      const toastIcon = document.getElementById('action-toast-icon');
+
+      let isDragging = false;
+      let startX = 0;
+      let startY = 0;
+      let currentX = 0;
+      let currentY = 0;
+      let isAnimating = false;
+      const SWIPE_THRESHOLD = 110;
+
+      function triggerToast(message, iconName, colorClass) {
+        if (!toast) return;
+        toastText.textContent = message;
+        toastIcon.textContent = iconName;
+        toast.className = 'fixed bottom-24 left-1/2 -translate-x-1/2 bg-on-surface text-surface-container-lowest px-5 py-2.5 rounded-full font-label-lg text-label-lg shadow-2xl pointer-events-none transition-all duration-300 z-50 flex items-center gap-2 opacity-100 translate-y-0';
+        setTimeout(() => {
+          toast.className = toast.className.replace('opacity-100 translate-y-0', 'opacity-0 translate-y-2');
+        }, 1800);
+      }
+
+      function updateCardTransform(x, y) {
+        if (!card) return;
+        const rotate = (x * 0.05).toFixed(2);
+        card.style.transform = `translate3d(${x}px, ${y}px, 0) rotate(${rotate}deg)`;
+
+        // Stamp opacities & scale
+        const ratio = Math.min(Math.abs(x) / SWIPE_THRESHOLD, 1);
+        if (x > 0) {
+          if (badgeLike) {
+            badgeLike.style.opacity = ratio;
+            badgeLike.style.transform = `scale(${0.75 + ratio * 0.25}) rotate(-12deg)`;
+          }
+          if (badgePass) badgePass.style.opacity = 0;
+        } else if (x < 0) {
+          if (badgePass) {
+            badgePass.style.opacity = ratio;
+            badgePass.style.transform = `scale(${0.75 + ratio * 0.25}) rotate(12deg)`;
+          }
+          if (badgeLike) badgeLike.style.opacity = 0;
+        } else {
+          if (badgeLike) badgeLike.style.opacity = 0;
+          if (badgePass) badgePass.style.opacity = 0;
+        }
+      }
+
+      function resetBadges() {
+        if (badgeLike) {
+          badgeLike.style.opacity = 0;
+          badgeLike.style.transform = 'scale(0.75) rotate(-12deg)';
+        }
+        if (badgePass) {
+          badgePass.style.opacity = 0;
+          badgePass.style.transform = 'scale(0.75) rotate(12deg)';
+        }
+      }
+
+      function springBack() {
+        if (!card) return;
+        card.classList.remove('card-flying-dismiss');
+        card.classList.add('card-rubber-spring');
+        card.style.transform = 'translate3d(0, 0, 0) rotate(0deg)';
+        resetBadges();
+        setTimeout(() => {
+          card.classList.remove('card-rubber-spring');
+        }, 450);
+      }
+
+      function dismissCard(direction) {
+        if (!card || isAnimating) return;
+        isAnimating = true;
+
+        card.classList.remove('card-rubber-spring');
+        card.classList.add('card-flying-dismiss');
+
+        const throwX = direction === 'right' ? window.innerWidth * 0.9 : -window.innerWidth * 0.9;
+        const throwRotate = direction === 'right' ? 24 : -24;
+
+        if (direction === 'right') {
+          if (badgeLike) {
+            badgeLike.style.opacity = 1;
+            badgeLike.style.transform = 'scale(1.05) rotate(-12deg)';
+          }
+          triggerToast('Liked Ananya! Spark sent ✨', 'favorite', 'text-primary');
+        } else {
+          if (badgePass) {
+            badgePass.style.opacity = 1;
+            badgePass.style.transform = 'scale(1.05) rotate(12deg)';
+          }
+          triggerToast('Profile Passed', 'close', 'text-secondary');
+        }
+
+        card.style.transform = `translate3d(${throwX}px, 60px, 0) rotate(${throwRotate}deg)`;
+        card.style.opacity = '0';
+
+        // Re-spawn or reset card after delay to allow viewing subsequent cards
+        setTimeout(() => {
+          card.classList.remove('card-flying-dismiss');
+          card.style.transform = 'scale(0.92) translate3d(0, 20px, 0)';
+          card.style.opacity = '0';
+          resetBadges();
+
+          setTimeout(() => {
+            card.classList.add('card-rubber-spring');
+            card.style.transform = 'translate3d(0, 0, 0) rotate(0deg)';
+            card.style.opacity = '1';
+            setTimeout(() => {
+              card.classList.remove('card-rubber-spring');
+              isAnimating = false;
+            }, 450);
+          }, 60);
+        }, 550);
+      }
+
+      // Pointer Drag Events
+      if (card) {
+        card.addEventListener('pointerdown', (e) => {
+          if (isAnimating) return;
+          // Ignore if clicking on interactive form inputs
+          if (e.target.closest('input, button, a')) return;
+          isDragging = true;
+          startX = e.clientX;
+          startY = e.clientY;
+          currentX = 0;
+          currentY = 0;
+          card.classList.remove('card-rubber-spring', 'card-flying-dismiss');
+          card.setPointerCapture(e.pointerId);
+        });
+
+        card.addEventListener('pointermove', (e) => {
+          if (!isDragging) return;
+          currentX = e.clientX - startX;
+          currentY = (e.clientY - startY) * 0.45; // damp vertical translation
+          updateCardTransform(currentX, currentY);
+        });
+
+        const handlePointerEnd = (e) => {
+          if (!isDragging) return;
+          isDragging = false;
+          try {
+            card.releasePointerCapture(e.pointerId);
+          } catch(err) {}
+
+          if (currentX > SWIPE_THRESHOLD) {
+            dismissCard('right');
+          } else if (currentX < -SWIPE_THRESHOLD) {
+            dismissCard('left');
+          } else {
+            springBack();
+          }
+        };
+
+        card.addEventListener('pointerup', handlePointerEnd);
+        card.addEventListener('pointercancel', handlePointerEnd);
+      }
+
+      function handleLike() {
+        dismissCard('right');
+      }
+
+      function handlePass() {
+        dismissCard('left');
+      }
+
+      function handleSuper() {
+        if (!card || isAnimating) return;
+        card.classList.add('card-rubber-spring');
+        card.style.transform = 'translate3d(0, -32px, 0) scale(1.02)';
+        triggerToast('Super Spark Delivered! ⭐', 'star', 'text-primary-fixed');
+        setTimeout(() => {
+          card.style.transform = 'translate3d(0, 0, 0) scale(1)';
+          setTimeout(() => card.classList.remove('card-rubber-spring'), 450);
+        }, 500);
+      }
+
+      function handleUndo() {
+        if (!card) return;
+        card.classList.add('card-rubber-spring');
+        card.style.transform = 'scale(1.04)';
+        triggerToast('Rewound last profile', 'replay', 'text-primary');
+        setTimeout(() => {
+          card.style.transform = 'translate3d(0, 0, 0) scale(1)';
+          setTimeout(() => card.classList.remove('card-rubber-spring'), 450);
+        }, 250);
+      }
+
+      document.getElementById('btn-like')?.addEventListener('click', handleLike);
+      document.getElementById('btn-pass')?.addEventListener('click', handlePass);
+      document.getElementById('btn-super')?.addEventListener('click', handleSuper);
+      document.getElementById('btn-undo')?.addEventListener('click', handleUndo);
+
+      document.getElementById('send-spark-btn')?.addEventListener('click', () => {
+        const inp = document.getElementById('custom-icebreaker');
+        if (inp && inp.value.trim()) {
+          triggerToast('Compliment delivered with care!', 'send', 'text-primary');
+          inp.value = '';
+        } else {
+          triggerToast('Type a brief message first', 'edit', 'text-secondary');
+        }
+      });
+
+      // Desktop keyboard navigation
+      window.addEventListener('keydown', (e) => {
+        if (document.activeElement && ['INPUT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
+        if (e.key === 'ArrowRight') handleLike();
+        if (e.key === 'ArrowLeft') handlePass();
+        if (e.key === 'ArrowUp') handleSuper();
+        if (e.key === 'Backspace' || e.key === 'z') handleUndo();
+      });
+    })();
+  </script>
+</div></main></div></body></html>

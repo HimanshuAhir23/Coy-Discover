@@ -1,0 +1,137 @@
+@import 'tailwindcss';
+
+@theme {
+  /* ── Core Material Design tokens ─────────────────── */
+  --color-surface: #fcf9f8;
+  --color-surface-dim: #dcd9d9;
+  --color-surface-bright: #fcf9f8;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f6f3f2;
+  --color-surface-container: #f0eded;
+  --color-surface-container-high: #eae7e7;
+  --color-surface-container-highest: #e4e2e1;
+  --color-on-surface: #1b1c1c;
+  --color-on-surface-variant: #594141;
+  --color-inverse-surface: #303030;
+  --color-inverse-on-surface: #f3f0ef;
+  --color-outline: #8c7070;
+  --color-outline-variant: #e0bfbf;
+  --color-primary: #ae263a;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #d04050;
+  --color-on-primary-container: #fffbff;
+  --color-inverse-primary: #ffb3b5;
+  --color-secondary: #625e59;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #e5dfd9;
+  --color-on-secondary-container: #66625d;
+  --color-tertiary: #006947;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #00855b;
+  --color-on-tertiary-container: #f5fff6;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-primary-fixed: #ffdada;
+  --color-primary-fixed-dim: #ffb3b5;
+  --color-on-primary-fixed: #40000b;
+  --color-on-primary-fixed-variant: #8f0b27;
+  --color-secondary-fixed: #e8e1dc;
+  --color-secondary-fixed-dim: #cbc5c0;
+  --color-on-secondary-fixed: #1e1b18;
+  --color-on-secondary-fixed-variant: #4a4642;
+  --color-background: #fcf9f8;
+  --color-on-background: #1b1c1c;
+  --color-surface-variant: #e4e2e1;
+  --color-surface-tint: #b1293c;
+
+  /* ── Extended Coy palette ────────────────────────── */
+  --color-coral: #F45B69;
+  --color-cream: #FFF8F2;
+  --color-emerald: #10B981;
+  --color-match-accent: #FFE4E6;
+  --color-porcelain: #FAF8F6;
+  --color-charcoal: #252525;
+  --color-muted: #858585;
+  --color-border-subtle: #F0EDE8;
+  --color-blush: #FFF0F1;
+  --color-lavender: #F3EEFF;
+  --color-peach: #FFECD2;
+  --color-rose-mist: #FDE8E9;
+
+  /* ── Typography ──────────────────────────────────── */
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --font-display: 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'Inter', sans-serif;
+}
+
+@layer base {
+  html, body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  body {
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+    background-color: #FAF8F6;
+    color: #252525;
+  }
+
+  /* Respect reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* ── Subtle heart pattern background ─────────────── */
+.bg-hearts-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 45l-1.2-1.1C22.5 38.1 18 34.6 18 30.5c0-3.1 2.4-5.5 5.5-5.5 1.5 0 2.9.7 3.8 1.7.9-1 2.4-1.7 3.8-1.7 3.1 0 5.5 2.4 5.5 5.5 0 4.1-4.5 7.6-10.8 13.4L30 45z' fill='%23ae263a' fill-opacity='0.025'/%3E%3C/svg%3E");
+}
+
+/* ── Shimmer loading effect ──────────────────────── */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 218, 218, 0.1) 25%,
+    rgba(255, 179, 181, 0.2) 50%,
+    rgba(255, 218, 218, 0.1) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+/* ── Pulse glow for match celebration ────────────── */
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(174, 38, 58, 0.2); }
+  50% { box-shadow: 0 0 0 20px rgba(174, 38, 58, 0); }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}

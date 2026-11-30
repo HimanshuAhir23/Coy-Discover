@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "inverse-primary": "#ffb3b5", "surface-tint": "#b1293c", "surface": "#fcf9f8", "surface-variant": "#e4e2e1", "inverse-on-surface": "#f3f0ef", "on-secondary-fixed": "#1e1b18", "surface-container-high": "#eae7e7", "on-primary": "#ffffff", "on-error-container": "#93000a", "on-surface": "#1b1c1c", "surface-dim": "#dcd9d9", "primary-container": "#d04050", "surface-container-highest": "#e4e2e1", "on-surface-variant": "#594141", "surface-bright": "#fcf9f8", "surface-container": "#f0eded", "on-secondary-fixed-variant": "#4a4642", "error": "#ba1a1a", "outline-variant": "#e0bfbf", "on-background": "#1b1c1c", "surface-container-low": "#f6f3f2", "tertiary-fixed-dim": "#4edea3", "on-tertiary-fixed": "#002113", "on-primary-container": "#fffbff", "background": "#fcf9f8", "on-error": "#ffffff", "on-secondary": "#ffffff", "tertiary-container": "#00855b", "error-container": "#ffdad6", "on-primary-fixed": "#40000b", "on-secondary-container": "#66625d", "tertiary": "#006947", "primary": "#ae263a", "on-primary-fixed-variant": "#8f0b27", "surface-container-lowest": "#ffffff", "on-tertiary": "#ffffff", "secondary-container": "#e5dfd9", "on-tertiary-fixed-variant": "#005236", "on-tertiary-container": "#f5fff6", "outline": "#8c7070", "secondary-fixed-dim": "#cbc5c0", "primary-fixed-dim": "#ffb3b5", "primary-fixed": "#ffdada", "inverse-surface": "#303030", "secondary-fixed": "#e8e1dc", "tertiary-fixed": "#6ffbbe", "secondary": "#625e59" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-xl": "2.25rem", "margin-md": "2rem", "space-lg": "1.5rem", "space-md": "1rem", "margin": "1rem", "space-sm": "0.5rem", "space-xs": "0.25rem", "margin-lg": "3rem", "gutter-md": "1.5rem", "gutter-lg": "2rem", "gutter": "1rem" }, "fontFamily": { "body-sm": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "headline-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "label-lg": ["Inter"], "headline-xl-mobile": ["Plus Jakarta Sans"], "label-md": ["Inter"], "headline-xl": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"] }, "fontSize": { "body-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "500" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "body-md": ["15px", { "lineHeight": "22px", "fontWeight": "400" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.005em", "fontWeight": "600" }], "body-lg": ["17px", { "lineHeight": "26px", "fontWeight": "400" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "headline-xl-mobile": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "headline-xl": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><aside class="fixed left-0 top-0 h-full w-[260px] bg-surface-container-low z-50 flex flex-col justify-between p-space-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="flex flex-col gap-space-lg"><div class="flex items-center justify-between px-space-xs pt-space-xs"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center shadow-[0_4px_16px_rgba(174,38,58,0.25)]"><span class="material-symbols-outlined text-on-primary text-xl">favorite</span></div><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">Coy</span></div><span class="font-label-sm text-label-sm text-primary bg-primary-fixed px-space-sm py-0.5 rounded-full">Discover</span></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary text-on-primary font-headline-sm shadow-[0_4px_16px_rgba(174,38,58,0.2)]"><a class="flex items-center justify-between px-space-md py-space-sm rounded-DEFAULT font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="home" href="#"><span>Home</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-DEFAULT font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="discover" href="#"><span>Discover</span></a><a aria-current="page" class="flex items-center justify-between px-space-md py-space-sm rounded-DEFAULT transition-all bg-primary text-on-primary font-headline-sm shadow-[0_4px_16px_rgba(174,38,58,0.2)]" data-path="matches" href="#"><span>Matches</span><span class="bg-primary-container text-on-primary-container font-label-sm text-label-sm px-2 py-0.5 rounded-full">4</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-DEFAULT font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="saved-sparks" href="#"><span>Saved Sparks</span></a></nav></div><div class="flex flex-col gap-space-md"><div class="bg-surface-container-lowest p-space-sm rounded-DEFAULT shadow-[0_2px_8px_rgba(37,37,37,0.03)] flex flex-col gap-space-xs"><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider px-space-xs">Controls</span><div class="flex items-center justify-between px-space-xs font-label-sm text-label-sm text-on-surface-variant"><span class="flex items-center gap-1"><kbd class="bg-surface-container px-1.5 py-0.5 rounded text-on-surface font-label-sm">←</kbd> Pass</span><span class="flex items-center gap-1"><kbd class="bg-surface-container px-1.5 py-0.5 rounded text-on-surface font-label-sm">→</kbd> Like</span><span class="flex items-center gap-1"><kbd class="bg-surface-container px-1.5 py-0.5 rounded text-on-surface font-label-sm">␣</kbd> Expand</span></div></div><div class="p-space-sm rounded-DEFAULT bg-surface-container-lowest shadow-[0_2px_12px_rgba(184,150,137,0.08)] flex items-center justify-between"><a class="flex items-center gap-space-sm min-w-0" data-path="profile-preview" href="#"><div class="relative flex-shrink-0"><img alt="Profile" class="w-10 h-10 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrDcBgw5wP7jHXMUvLVNbB8nHY5lolEOH-8UymDtTbCssqx0uLFZnXfRpHqyJ_abQUxi7IQzBVfUPz1Pso6swuLNwY9ZBLgeMCF7iOoW0GQ93sJpeWGGDTGdTp2EJBAn8jbhBY7c7sEdK3R02z4qaHmtnQw5ojHDkVU0Hdsjo-Dnp3RJBiAcVhfukwBla2j3tQRS14vfKfAJQKE58eHqoAn2vEFO78tZTiXlJ6BxkVrGkA"/><div class="absolute -bottom-0.5 -right-0.5 w-3.5 h-3.5 bg-tertiary rounded-full ring-2 ring-surface-container-lowest flex items-center justify-center"><span class="material-symbols-outlined text-[9px] text-on-tertiary">check</span></div></div><div class="flex flex-col min-w-0"><span class="font-label-lg text-label-lg text-on-surface truncate">Kabir</span><span class="font-label-sm text-label-sm text-on-surface-variant truncate">Indore · 90% ready</span></div></a><a class="w-8 h-8 rounded-full flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-lg">settings</span></a></div></div></aside><div class="pl-[260px]"><header class="fixed top-0 left-[260px] right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40"><div class="h-16 w-full px-gutter-lg flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="flex items-center gap-1.5 bg-surface-container-low px-space-md py-1.5 rounded-full shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><span class="material-symbols-outlined text-primary text-base">location_on</span><span class="font-label-md text-label-md text-on-surface">Indore · 25 km</span></div></div><div class="flex items-center gap-space-sm"><button class="flex items-center gap-1.5 bg-surface-container-low hover:bg-surface-container px-space-md py-1.5 rounded-full font-label-md text-label-md text-on-surface transition-colors shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><span class="material-symbols-outlined text-base">tune</span><span>Filters</span></button><button class="relative w-9 h-9 rounded-full bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface transition-colors shadow-[0_1px_4px_rgba(0,0,0,0.02)]"><span class="material-symbols-outlined text-lg">notifications</span><span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-primary"></span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-fixed" src="https://lh3.googleusercontent.com/aida/ALJJyrDcBgw5wP7jHXMUvLVNbB8nHY5lolEOH-8UymDtTbCssqx0uLFZnXfRpHqyJ_abQUxi7IQzBVfUPz1Pso6swuLNwY9ZBLgeMCF7iOoW0GQ93sJpeWGGDTGdTp2EJBAn8jbhBY7c7sEdK3R02z4qaHmtnQw5ojHDkVU0Hdsjo-Dnp3RJBiAcVhfukwBla2j3tQRS14vfKfAJQKE58eHqoAn2vEFO78tZTiXlJ6BxkVrGkA"/></div></div></header><main class="w-full pt-16 bg-surface min-h-screen"><div class="flex flex-col w-full">
+<div class="w-full max-w-[1520px] mx-auto px-gutter-md py-space-md">
+<!-- Top Editorial Header & Ambient Stats -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md pb-space-lg">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-2">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary bg-primary-fixed/60 px-2.5 py-0.5 rounded-full font-semibold">Connections &amp; Sparks</span>
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Realtime updates</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">Your Matches</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Good things happen when interest is mutual. Take your time, spark a real conversation.</p>
+</div>
+<!-- Quick Metric Pills -->
+<div class="flex items-center gap-space-sm">
+<div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-2.5 rounded-full shadow-sm">
+<div class="w-7 h-7 rounded-full bg-primary/10 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-sm font-semibold" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Mutual Sparks</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold leading-tight">4 Active</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-low px-space-md py-2.5 rounded-full shadow-sm">
+<div class="w-7 h-7 rounded-full bg-tertiary/10 text-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-sm font-semibold">verified</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Safety Rating</span>
+<span class="font-label-lg text-label-lg text-on-surface font-bold leading-tight">100% ID Verified</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Main 2-Column Split Workspace -->
+<div class="grid grid-cols-12 gap-space-lg items-start">
+<!-- LEFT COLUMN: Match Roster & Threads (5 Columns on Desktop) -->
+<div class="col-span-12 lg:col-span-5 flex flex-col gap-space-md">
+<!-- Search & Segmented Switcher Card -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col gap-space-md">
+<!-- Search & Filter Bar -->
+<div class="flex items-center gap-space-xs">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg">search</span>
+<input class="w-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant text-body-sm font-body-sm pl-10 pr-4 py-2.5 rounded-full outline-none focus:bg-surface-container focus:ring-2 focus:ring-primary/20 transition-all" id="matchSearchInput" placeholder="Search sparks by name, vibe or city..." type="text"/>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container-low hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="Filter Matches">
+<span class="material-symbols-outlined text-lg">tune</span>
+</button>
+</div>
+<!-- Segmented Tab Bar -->
+<div class="grid grid-cols-2 p-1 bg-surface-container-low rounded-full">
+<button class="py-1.5 px-space-md rounded-full font-label-md text-label-md transition-all shadow-sm bg-surface-container-lowest text-primary font-bold flex items-center justify-center gap-1.5" id="tabActive" onclick="toggleMatchesTab('active')">
+<span>Active Matches</span>
+<span class="w-4 h-4 rounded-full bg-primary text-on-primary text-[10px] flex items-center justify-center">4</span>
+</button>
+<button class="py-1.5 px-space-md rounded-full font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1.5" id="tabEmpty" onclick="toggleMatchesTab('empty')">
+<span>Empty State Preview</span>
+</button>
+</div>
+</div>
+<!-- Dynamic Container for Active List or Empty State -->
+<div class="flex flex-col gap-space-md" id="matchesContentArea">
+<!-- New Mutual Sparks Bubble Ribbon -->
+<div class="bg-surface-container-lowest p-space-md rounded-lg shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface font-bold">New Mutual Sparks</span>
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+</div>
+<span class="font-label-sm text-label-sm text-primary hover:underline cursor-pointer">View All (4)</span>
+</div>
+<!-- Horizontal Avatar Scroll Deck -->
+<div class="flex items-center gap-space-md overflow-x-auto pb-1 pt-2">
+<!-- Spark 1: Ananya (Selected) -->
+<div class="flex flex-col items-center gap-1.5 cursor-pointer group flex-shrink-0" onclick="selectThread('ananya')">
+<div class="relative p-0.5 rounded-full bg-gradient-to-tr from-primary via-primary-container to-primary-fixed shadow-[0_4px_16px_rgba(174,38,58,0.25)]">
+<div class="w-16 h-16 rounded-full overflow-hidden p-0.5 bg-surface-container-lowest">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-300" data-alt="Warm natural portrait of Ananya, a 22-year-old Indian woman laughing genuinely in an ambient rustic coffee shop with warm wooden interiors and golden afternoon light illuminating her cozy terracotta knit sweater" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeQl9mJ74_f6REuX5YtU6ScYu1Tipznwfg3OSPHDiNRnd_bHill8rVMW7vLmRCbPQF1bXivZCu3BVLwWVaZmc1NKzP9Sg9ZYKKauY0FxXeCTOkEy9Pv8Ri_5DvikD5dISFf7H0bIhJRYLsWfYt4E46dQjUGcoDrWNXUqrv5nakKls_lW8wnMAX3WiKCMYN_YLtBJCgFMkL_xm0LUAkr-1YYD1Dn-iYo1EY7DkzsoyW"/>
+</div>
+<span class="absolute -bottom-1 -right-0.5 bg-primary text-on-primary font-label-sm text-[10px] px-1.5 py-0.2 rounded-full shadow-sm border border-surface-container-lowest">TODAY</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-label-md text-label-md text-on-surface font-semibold group-hover:text-primary transition-colors">Ananya, 22</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Indore</span>
+</div>
+</div>
+<!-- Spark 2: Meera -->
+<div class="flex flex-col items-center gap-1.5 cursor-pointer group flex-shrink-0" onclick="selectThread('meera')">
+<div class="relative p-0.5 rounded-full bg-surface-container-high group-hover:bg-primary-fixed transition-colors">
+<div class="w-16 h-16 rounded-full overflow-hidden p-0.5 bg-surface-container-lowest">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-300" data-alt="Editorial portrait of Meera, a 23-year-old Indian artist smiling in a luminous bohemian studio surrounded by colorful oil paintings and paintbrushes, wearing a dusty rose button-up shirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDuu2VLcEjJtaNdSf0UKbq5mLQ06eu8sXxjkeCAz7g0wEEED6WH7aBaM4I4Vo7Z_cXpncXNkF94BuAFS7Xu8-qdWsfUrHuQOAe6a26LrTvsR7YhhlNtNMZ_lu-zJFEN-ly3NKi6ENdr4LHAZmDXXe5G9OtCA4QXW-gKeA0C5Tjmc0bn0XgUhAtq37H_CKi3aU0tbcCX7qUTfqT2GTfEUB6WZapUJagCNM4DDO1zDr3"/>
+</div>
+<span class="absolute -bottom-1 -right-0.5 bg-tertiary text-on-tertiary font-label-sm text-[10px] px-1.5 py-0.2 rounded-full shadow-sm border border-surface-container-lowest">NEW</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-label-md text-label-md text-on-surface font-medium group-hover:text-primary transition-colors">Meera, 23</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Mumbai</span>
+</div>
+</div>
+<!-- Spark 3: Rohan -->
+<div class="flex flex-col items-center gap-1.5 cursor-pointer group flex-shrink-0" onclick="selectThread('rohan')">
+<div class="relative p-0.5 rounded-full bg-surface-container-high group-hover:bg-primary-fixed transition-colors">
+<div class="w-16 h-16 rounded-full overflow-hidden p-0.5 bg-surface-container-lowest">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-300" data-alt="Relaxed portrait of Rohan, a 25-year-old Indian architect sitting in an indie bookstore cafe with sketches and an open notebook, olive green overshirt, soft ambient fairy lights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_r3a8hyaCzdDvO-iQeL9mvZPIDZneYbQfQwmAfYr884AG3BdUI5M2SEu0gJPXv_4nZV1FtN7fMAYtlHj2pulhK3upSGZXQVyLBoS7CZqYo7dv0QkPc9NcfIRAJAG27469wEY2FQz0N9Sx-KjaGrqOsbpv1dLCRzpFIMAOoEg3KrP0zzRamtm9M1-otW2exJlo28JJ5-5Q4A-jj9D4W9uSgvn4zCZ44d5vfy4cOMuY"/>
+</div>
+<span class="absolute -bottom-1 -right-0.5 bg-secondary text-on-secondary font-label-sm text-[10px] px-1.5 py-0.2 rounded-full shadow-sm border border-surface-container-lowest">YEST</span>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-label-md text-label-md text-on-surface font-medium group-hover:text-primary transition-colors">Rohan, 25</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Pune</span>
+</div>
+</div>
+<!-- Spark 4: Tara (Discover queue) -->
+<div class="flex flex-col items-center gap-1.5 cursor-pointer group flex-shrink-0 opacity-80 hover:opacity-100 transition-opacity">
+<div class="relative p-0.5 rounded-full bg-secondary-container">
+<div class="w-16 h-16 rounded-full overflow-hidden p-0.5 bg-surface-container-lowest">
+<img class="w-full h-full object-cover rounded-full group-hover:scale-105 transition-transform duration-300" data-alt="Candid outdoor portrait of Tara, a 24-year-old traveler laughing in an antique street market in Jaipur, warm earth tones, natural sun flare" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASbUSRsPWFPF4znDDQKVYgXJG8i0bqz2lOqREOE2mjA4MOiEFe65gFJQXFWFQlfwiRRiRWfu_5FR3-FuV-2F-vBvXjh0b6JHDm9Sd49TALLr8pKu3E28leoW6-sSgvJa98VY_-VawOU_D-EUYIJWo-_DiwtxrP6dPSQaYe3OQBQFJaUFU7j4cw1G1j7bRJz4HtDxI3IdPbr8e0CLD09FMHBySdqSRfOQ_maqxEBV5a"/>
+</div>
+<div class="absolute -bottom-0.5 -right-0.5 w-4 h-4 rounded-full bg-tertiary flex items-center justify-center text-on-tertiary">
+<span class="material-symbols-outlined text-[10px]">check</span>
+</div>
+</div>
+<div class="flex flex-col items-center">
+<span class="font-label-md text-label-md text-on-surface font-medium">Tara, 24</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Jaipur</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Conversations Feed List -->
+<div class="bg-surface-container-lowest p-space-sm rounded-lg shadow-sm flex flex-col gap-1.5">
+<div class="px-space-sm pt-space-xs pb-1 flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant font-semibold">Conversations</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sorted by recent</span>
+</div>
+<!-- Thread 1: Ananya (Active / Selected State) -->
+<div class="p-space-md rounded-DEFAULT bg-primary-fixed/20 hover:bg-primary-fixed/30 cursor-pointer transition-all flex items-center gap-space-md shadow-sm" id="threadCardAnanya" onclick="selectThread('ananya')">
+<div class="relative flex-shrink-0">
+<img class="w-13 h-13 rounded-full object-cover shadow-sm ring-2 ring-primary" data-alt="Portrait of Ananya smiling warmly with iced latte in cozy brick cafe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuEuqoBjTUZG6Dfl3X6hNfe7TJx53tHVr9lVgoRwFOAdmSS2VLqDkj-pUM88X5fLs6zaDmfvlTG0HmPpzDO9Os53-U5sfnDFSYRBjgIY7QmLuNxXdbECu1v-9UQxMkzBiwnFh8NapsXeYTezq8_L_Wsw3kHL0zLX-EDHK3-U0088t3sDtzVP5xP33hXhMw_wJS7zoJvO5CnZHHggxQYfIA_qGU4Fbgak_TVnq3hnL7"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-tertiary ring-2 ring-surface-container-lowest"></span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between mb-0.5">
+<div class="flex items-center gap-1.5 min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-bold truncate">Ananya</span>
+<span class="material-symbols-outlined text-sm text-tertiary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-semibold flex-shrink-0">2m ago</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface truncate font-semibold">
+                  Debating film scores over iced cinnamon...
+                </p>
+<div class="flex items-center gap-2 mt-1">
+<span class="bg-primary text-on-primary text-[10px] font-label-sm px-1.5 py-0.2 rounded-full font-bold">1 new</span>
+<span class="text-on-surface-variant text-[11px] font-label-sm truncate">Sparked on prompt "Soundtracks"</span>
+</div>
+</div>
+</div>
+<!-- Thread 2: Meera -->
+<div class="p-space-md rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all flex items-center gap-space-md" id="threadCardMeera" onclick="selectThread('meera')">
+<div class="relative flex-shrink-0">
+<img class="w-13 h-13 rounded-full object-cover shadow-sm" data-alt="Artist portrait of Meera in paint studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbDzYiq2epQ8yTIJPBQgbnPDVKeQTDrZk4F59GT4nfEe8J0KoLZxI6Pgc1nVEPIXy34xc1JkW6uA3R5P_Em0d3mDIz42MoA9MyGPGDKupTvdxk8CPZ5J1HDi-EaXrp_mD4wv9985oqhUQsQOMzl_2s9QqxKaR9ANw1KAeN_s5qsDJ3Vi4TIvsyFbPc0DmArWF_rNTjqjIgV4y7tF3wPC-Bxpb6jzuicTXZKSNR4VzR"/>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between mb-0.5">
+<div class="flex items-center gap-1.5 min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Meera</span>
+<span class="material-symbols-outlined text-sm text-tertiary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex-shrink-0">1h ago</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+<span class="text-primary font-medium">You:</span> The light in your studio paintings is stunning!
+                </p>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="material-symbols-outlined text-xs text-secondary">done_all</span>
+<span class="text-on-surface-variant text-[11px] font-label-sm">Delivered</span>
+</div>
+</div>
+</div>
+<!-- Thread 3: Rohan -->
+<div class="p-space-md rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all flex items-center gap-space-md" id="threadCardRohan" onclick="selectThread('rohan')">
+<div class="relative flex-shrink-0">
+<img class="w-13 h-13 rounded-full object-cover shadow-sm" data-alt="Architect Rohan sitting with notebook and coffee cup in library" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaFWrui7NAJAqWgv4C8MaKFa6ZnpPbBmf9hTjCYcJuqmIwFmLPeWm5WlEYQGhuJrUWsk7a7gcOgp3VRhpPJh75znOtUi8ExT-mJsg15q1l5uREbjJXv_0tFVT9SRYgdY_Zguj-YysMKMA-qsHs4wkpmRVFCfLmZQGjrop9t-axCbBjJB0fs1iPYjv9H7ROd8T8wGUbSPoEH6adq58PzLog825h34Cf94pf6rU6pwd7"/>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between mb-0.5">
+<div class="flex items-center gap-1.5 min-w-0">
+<span class="font-label-lg text-label-lg text-on-surface font-semibold truncate">Rohan</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex-shrink-0">Yesterday</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">
+                  That bookstore cafe in Old Town is my favorite spot on rainy...
+                </p>
+<div class="flex items-center gap-1.5 mt-1">
+<span class="text-on-surface-variant text-[11px] font-label-sm">Rohan sent a voice note (0:42)</span>
+</div>
+</div>
+</div>
+<!-- Privacy Trust Footnote -->
+<div class="mt-2 p-space-sm bg-surface-container-low rounded-DEFAULT flex items-center gap-space-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-base">lock</span>
+<span class="font-label-sm text-[11px] leading-tight">All messages on Coy are end-to-end encrypted. We never share your personal contact until you both consent.</span>
+</div>
+</div>
+</div>
+<!-- Empty State Mock Panel (Toggled via Segment) -->
+<div class="hidden bg-surface-container-lowest p-space-xl rounded-lg shadow-sm flex-col items-center text-center gap-space-md" id="matchesEmptyStateArea">
+<div class="w-16 h-16 rounded-full bg-primary-fixed flex items-center justify-center text-primary shadow-inner">
+<span class="material-symbols-outlined text-3xl">redeem</span>
+</div>
+<div class="flex flex-col gap-1 max-w-xs">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">No Conversations Yet</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mutual sparks ignite when you like prompts or compliment profiles in Discover. Don't be shy!</p>
+</div>
+<button class="bg-primary text-on-primary font-label-lg text-label-lg px-space-lg py-2.5 rounded-full shadow-[0_4px_16px_rgba(174,38,58,0.25)] hover:bg-primary-container transition-all" onclick="toggleMatchesTab('active')">
+            Back to Active Matches
+          </button>
+</div>
+</div>
+<!-- RIGHT COLUMN: Deep Chat Conversation Workspace (7 Columns on Desktop) -->
+<div class="col-span-12 lg:col-span-7 flex flex-col">
+<div class="bg-surface-container-lowest rounded-lg shadow-sm flex flex-col h-[760px] overflow-hidden relative">
+<!-- Chat Header Bar -->
+<div class="px-space-lg py-space-md bg-surface-container-lowest flex items-center justify-between border-b border-surface-container shadow-xs z-10">
+<div class="flex items-center gap-space-md min-w-0">
+<div class="relative flex-shrink-0">
+<img class="w-12 h-12 rounded-full object-cover ring-2 ring-primary-fixed" data-alt="Ananya, 22 year old woman laughing warmly in cafe" id="chatActiveAvatar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxxVtcG02LBMkvstzVY7JOzztAcjDRLW9ux5bQBTwacy1IKhK1vw9c2mwrBT5dbk3YcXKQ0E9ugqlwDh2qaFMgUm6NfkU9tS0Zne5S2H2otjAG9Vi6Jc__0yhjsv-vebQQoV-MS56zK3DVdgJJJegOKAqjiSif86xD3YWPSJVsNtY8phiwuPz6fcsAN3UKQnJPoV92chKtAfF7I2UnZ4RoU5PyeKlGEMB2MqYj9lmr"/>
+<span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-tertiary ring-2 ring-surface-container-lowest"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<h2 class="font-headline-sm text-headline-sm text-on-surface truncate" id="chatActiveName">Ananya, 22</h2>
+<span class="flex items-center gap-1 bg-tertiary-fixed/40 text-on-tertiary-fixed px-2 py-0.5 rounded-full text-label-sm font-label-sm font-medium">
+<span class="material-symbols-outlined text-xs text-tertiary font-bold">verified</span>
+<span>Verified</span>
+</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant text-label-sm font-label-sm">
+<span>Indore · 4 km away</span>
+<span>•</span>
+<span class="text-tertiary font-medium">Active now</span>
+</div>
+</div>
+</div>
+<!-- Chat Actions Deck -->
+<div class="flex items-center gap-space-xs">
+<button class="w-10 h-10 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="Safety &amp; Support">
+<span class="material-symbols-outlined text-xl">shield</span>
+</button>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" onclick="toggleProfileDrawer()" title="Profile Details">
+<span class="material-symbols-outlined text-xl">account_circle</span>
+</button>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors" title="More Options">
+<span class="material-symbols-outlined text-xl">more_vert</span>
+</button>
+</div>
+</div>
+<!-- Chat Conversation Scroll Stream -->
+<div class="flex-1 overflow-y-auto px-space-lg py-space-lg flex flex-col gap-space-md bg-surface-container-low/30" id="chatMessageStream">
+<!-- Mutual Match Card Pin -->
+<div class="flex flex-col items-center text-center my-space-xs">
+<div class="bg-surface-container-lowest px-space-lg py-space-md rounded-DEFAULT shadow-xs flex flex-col items-center gap-1.5 max-w-md">
+<div class="flex items-center -space-x-2">
+<div class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Kabir profile photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQUnz-yxRMbew4AonhDbwLXo2hzRdTVhSJejnfLvbxBleGnW5Odz6K3ghLWGKw7zfmLbAu3fCLRyi_JY1GgeFqfvTd8TLaR94WBORmlYzsGxZgqP45VPt05lp8dmdrDX3QxUkCDk5m6px4LEWiTEjA1nnpuGJ2-IzXbM9KhP8jmKlyB5hUZZdo5jdSkBU2Qs7fUZBsqi7T9LoKjZkPI0TSLcK0T5UG-QoFLfVDr72b"/>
+</div>
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-on-primary ring-2 ring-surface-container-lowest shadow-sm">
+<span class="material-symbols-outlined text-sm">favorite</span>
+</div>
+<div class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-surface-container-lowest">
+<img class="w-full h-full object-cover" data-alt="Ananya profile photo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAj9oZI3S4GCTClCZ5r6zo05Pkd82eG-ZMWTVOTmovJW3zoEgpj9e7T4oCiYhwFJUqYINjp12vHrtqir4ZaXV6OBnoFTwqRApCN_3Chi50Gk3Xa1Ge1524z5GJ72SC53Drs8sZmm2RSWTrmbcnFy-SbhvuBwo4syEyICTipmXE9u5ztZNWnxzDQYM1jvY9a-E-om2QO1nq6_-EIdXXrTCQYlaIs1DCghKrWxlh95g4Y"/>
+</div>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-semibold pt-1">You and Ananya sparked today!</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">You both liked each other's passion for music soundtracks &amp; weekend cafes.</span>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant mt-2">Today, 2:15 PM</span>
+</div>
+<!-- Icebreaker Hook Card (Tactile Warm Modernist Prompt) -->
+<div class="max-w-lg self-start bg-secondary-container/40 p-space-md rounded-DEFAULT shadow-2xs flex flex-col gap-space-xs">
+<div class="flex items-center gap-1.5 text-primary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-sm">lightbulb</span>
+<span>Sparked Prompt Response</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+                "The one song I can listen to on repeat without skipping is 'Mystery of Love' by Sufjan Stevens, preferably while sketching at a cafe."
+              </p>
+</div>
+<!-- Outgoing Message from Kabir -->
+<div class="flex flex-col items-end self-end max-w-md gap-1">
+<div class="bg-primary text-on-primary p-space-md rounded-t-DEFAULT rounded-bl-DEFAULT shadow-sm font-body-md text-body-md">
+                No way! Sufjan's soundtrack work is pure magic. Do you also listen to Alexandre Desplat or Ludwig Göransson when you're focusing?
+              </div>
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-[11px] pr-1">
+<span>2:18 PM</span>
+<span class="material-symbols-outlined text-xs text-primary" style="font-variation-settings: 'FILL' 1;">done_all</span>
+</div>
+</div>
+<!-- Incoming Response from Ananya -->
+<div class="flex flex-col items-start self-start max-w-md gap-1">
+<div class="flex items-end gap-2">
+<img class="w-7 h-7 rounded-full object-cover flex-shrink-0" data-alt="Small thumbnail avatar of Ananya" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4X2NR31FEyFmEHcCCcrRsyxo93-rNTgRw-WeaFe5-MUMeQbMK3Ob_GouRaoY1NqvsLaONFL0sACFooEfsuEmBIK0XnOW01aBkz858URArORzIykvAjV0-FBSJ4WI3T8eajuvvIsp7pGdeQmB-wQErVToTwrYGZ5v5hyOyM5J8yPF2H0UOLe7j0rzMGwL3gSF9JDHT4kVax0fVmrLjZSeAQGL2sxYLmdsyojMXLI09"/>
+<div class="bg-surface-container-lowest text-on-surface p-space-md rounded-t-DEFAULT rounded-br-DEFAULT shadow-xs font-body-md text-body-md">
+                  Haha yes!! Desplat’s score for Grand Budapest Hotel is literally my go-to painting music. 🎨✨
+                </div>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant pl-9">2:20 PM</span>
+</div>
+<!-- Incoming Response 2 (Rich Bubble with Coffee Suggestion) -->
+<div class="flex flex-col items-start self-start max-w-md gap-1">
+<div class="flex items-end gap-2">
+<div class="w-7"></div> <!-- Spacer for avatar alignment -->
+<div class="bg-surface-container-lowest text-on-surface p-space-md rounded-DEFAULT shadow-xs font-body-md text-body-md flex flex-col gap-2">
+<span>Debating film scores over iced cinnamon latte sounds like an afternoon well spent though! Have you been to the new roastery near Sarafa?</span>
+<!-- Interactive Mini Card within Chat -->
+<div class="p-2.5 bg-surface-container-low rounded-DEFAULT flex items-center justify-between gap-2">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-base">local_cafe</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">The Cellar Co. Roastery</span>
+<span class="font-label-sm text-[11px] text-on-surface-variant">Sarafa Bazaar · 1.2 km away</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-sm">open_in_new</span>
+</div>
+</div>
+</div>
+<span class="font-label-sm text-[11px] text-on-surface-variant pl-9">2:22 PM</span>
+</div>
+<!-- Dynamic new messages container -->
+<div class="flex flex-col gap-space-md" id="dynamicMessages"></div>
+</div>
+<!-- Chat Compose Field Footer -->
+<div class="p-space-md bg-surface-container-lowest border-t border-surface-container flex flex-col gap-space-xs">
+<!-- Quick Suggestion Icebreakers -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-1">
+<button class="bg-surface-container-low hover:bg-surface-container text-on-surface font-label-sm text-label-sm px-3 py-1 rounded-full whitespace-nowrap transition-colors" onclick="insertSuggestion('I would love that! How is Thursday afternoon for you?')">
+                ☕ "I would love that! How is Thursday afternoon?"
+              </button>
+<button class="bg-surface-container-low hover:bg-surface-container text-on-surface font-label-sm text-label-sm px-3 py-1 rounded-full whitespace-nowrap transition-colors" onclick="insertSuggestion('The Cellar Co. has the best cold brew in the city!')">
+                ✨ "The Cellar Co. has the best cold brew!"
+              </button>
+<button class="bg-surface-container-low hover:bg-surface-container text-on-surface font-label-sm text-label-sm px-3 py-1 rounded-full whitespace-nowrap transition-colors" onclick="insertSuggestion('Send me your favorite soundtrack playlist!')">
+                🎵 "Send me your soundtrack playlist!"
+              </button>
+</div>
+<!-- Input & Send Control Box -->
+<form class="flex items-center gap-space-sm pt-1" id="chatComposeForm" onsubmit="sendMessage(event)">
+<button class="w-10 h-10 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" title="Send a Photo" type="button">
+<span class="material-symbols-outlined text-xl">image</span>
+</button>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors" title="Send Voice Spark" type="button">
+<span class="material-symbols-outlined text-xl">mic</span>
+</button>
+<div class="relative flex-1">
+<input autocomplete="off" class="w-full bg-surface-container-low text-on-surface placeholder:text-on-surface-variant text-body-md font-body-md px-space-md py-3 rounded-full outline-none focus:bg-surface-container focus:ring-2 focus:ring-primary/20 transition-all" id="chatTextInput" placeholder="Message Ananya with a warm thought..." type="text"/>
+</div>
+<button class="w-11 h-11 rounded-full bg-primary hover:bg-primary-container text-on-primary flex items-center justify-center shadow-[0_4px_16px_rgba(174,38,58,0.35)] transition-all transform active:scale-95 flex-shrink-0" title="Send Message" type="submit">
+<span class="material-symbols-outlined text-xl">send</span>
+</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Inline Script for Segment Toggling, Thread Switching, and Chat Dispatch -->
+<script>
+    function toggleMatchesTab(tab) {
+      const activeBtn = document.getElementById('tabActive');
+      const emptyBtn = document.getElementById('tabEmpty');
+      const contentArea = document.getElementById('matchesContentArea');
+      const emptyArea = document.getElementById('matchesEmptyStateArea');
+
+      if (tab === 'active') {
+        activeBtn.className = "py-1.5 px-space-md rounded-full font-label-md text-label-md transition-all shadow-sm bg-surface-container-lowest text-primary font-bold flex items-center justify-center gap-1.5";
+        emptyBtn.className = "py-1.5 px-space-md rounded-full font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1.5";
+        contentArea.classList.remove('hidden');
+        emptyArea.classList.add('hidden');
+        emptyArea.classList.remove('flex');
+      } else {
+        emptyBtn.className = "py-1.5 px-space-md rounded-full font-label-md text-label-md transition-all shadow-sm bg-surface-container-lowest text-primary font-bold flex items-center justify-center gap-1.5";
+        activeBtn.className = "py-1.5 px-space-md rounded-full font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface flex items-center justify-center gap-1.5";
+        contentArea.classList.add('hidden');
+        emptyArea.classList.remove('hidden');
+        emptyArea.classList.add('flex');
+      }
+    }
+
+    function selectThread(who) {
+      const cardAnanya = document.getElementById('threadCardAnanya');
+      const cardMeera = document.getElementById('threadCardMeera');
+      const cardRohan = document.getElementById('threadCardRohan');
+      const chatActiveName = document.getElementById('chatActiveName');
+      const chatInput = document.getElementById('chatTextInput');
+
+      // Reset card highlights
+      [cardAnanya, cardMeera, cardRohan].forEach(card => {
+        if(card) {
+          card.className = "p-space-md rounded-DEFAULT bg-surface-container-lowest hover:bg-surface-container-low cursor-pointer transition-all flex items-center gap-space-md";
+        }
+      });
+
+      if (who === 'ananya') {
+        cardAnanya.className = "p-space-md rounded-DEFAULT bg-primary-fixed/20 hover:bg-primary-fixed/30 cursor-pointer transition-all flex items-center gap-space-md shadow-sm";
+        chatActiveName.textContent = "Ananya, 22";
+        chatInput.placeholder = "Message Ananya with a warm thought...";
+      } else if (who === 'meera') {
+        cardMeera.className = "p-space-md rounded-DEFAULT bg-primary-fixed/20 hover:bg-primary-fixed/30 cursor-pointer transition-all flex items-center gap-space-md shadow-sm";
+        chatActiveName.textContent = "Meera, 23";
+        chatInput.placeholder = "Reply to Meera's artwork discussion...";
+      } else if (who === 'rohan') {
+        cardRohan.className = "p-space-md rounded-DEFAULT bg-primary-fixed/20 hover:bg-primary-fixed/30 cursor-pointer transition-all flex items-center gap-space-md shadow-sm";
+        chatActiveName.textContent = "Rohan, 25";
+        chatInput.placeholder = "Reply to Rohan's voice note...";
+      }
+    }
+
+    function insertSuggestion(text) {
+      const input = document.getElementById('chatTextInput');
+      input.value = text;
+      input.focus();
+    }
+
+    function sendMessage(e) {
+      e.preventDefault();
+      const input = document.getElementById('chatTextInput');
+      const msg = input.value.trim();
+      if (!msg) return;
+
+      const dynamicContainer = document.getElementById('dynamicMessages');
+      const now = new Date();
+      const timeStr = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+      const newBubble = document.createElement('div');
+      newBubble.className = "flex flex-col items-end self-end max-w-md gap-1";
+      newBubble.innerHTML = `
+        <div class="bg-primary text-on-primary p-space-md rounded-t-DEFAULT rounded-bl-DEFAULT shadow-sm font-body-md text-body-md animate-fadeIn">
+          ${escapeHtml(msg)}
+        </div>
+        <div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-[11px] pr-1">
+          <span>${timeStr}</span>
+          <span class="material-symbols-outlined text-xs text-primary" style="font-variation-settings: 'FILL' 1;">done</span>
+        </div>
+      `;
+
+      dynamicContainer.appendChild(newBubble);
+      input.value = '';
+
+      // Scroll to bottom
+      const stream = document.getElementById('chatMessageStream');
+      stream.scrollTop = stream.scrollHeight;
+
+      // Simulated friendly typing reaction after 1.5s
+      setTimeout(() => {
+        const replyBubble = document.createElement('div');
+        replyBubble.className = "flex flex-col items-start self-start max-w-md gap-1";
+        replyBubble.innerHTML = `
+          <div class="flex items-end gap-2">
+            <img src="placeholder" data-alt="Ananya avatar" class="w-7 h-7 rounded-full object-cover flex-shrink-0" />
+            <div class="bg-surface-container-lowest text-on-surface p-space-md rounded-t-DEFAULT rounded-br-DEFAULT shadow-xs font-body-md text-body-md">
+              Sounds like a plan! Let's do it 😊
+            </div>
+          </div>
+          <span class="font-label-sm text-[11px] text-on-surface-variant pl-9">${timeStr}</span>
+        `;
+        dynamicContainer.appendChild(replyBubble);
+        stream.scrollTop = stream.scrollHeight;
+      }, 1400);
+    }
+
+    function escapeHtml(text) {
+      const map = {
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#039;'
+      };
+      return text.replace(/[&<>"']/g, m => map[m]);
+    }
+
+    function toggleProfileDrawer() {
+      // Gentle notification pulse
+      const activeName = document.getElementById('chatActiveName').textContent;
+      alert(`Opening profile summary for ${activeName}. Verified photos and prompt history.`);
+    }
+
+    // Live search filter in Match roster
+    document.getElementById('matchSearchInput')?.addEventListener('input', function(e) {
+      const term = e.target.value.toLowerCase();
+      ['threadCardAnanya', 'threadCardMeera', 'threadCardRohan'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) {
+          const matchText = el.innerText.toLowerCase();
+          el.style.display = matchText.includes(term) ? 'flex' : 'none';
+        }
+      });
+    });
+  </script>
+</div></main></div></body></html>

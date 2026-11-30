@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;min-height:100%;margin:0;padding:0;}body{overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'on-primary': '#ffffff', 'on-secondary-fixed-variant': '#4a4642', 'primary-fixed': '#ffdada', 'on-error': '#ffffff', 'on-surface': '#1b1c1c', 'surface-bright': '#fcf9f8', 'surface': '#fcf9f8', 'inverse-primary': '#ffb3b5', 'on-primary-container': '#fffbff', 'inverse-on-surface': '#f3f0ef', 'error-container': '#ffdad6', 'on-error-container': '#93000a', 'tertiary-fixed-dim': '#4edea3', 'on-secondary': '#ffffff', 'on-tertiary': '#ffffff', 'on-tertiary-fixed': '#002113', 'tertiary-container': '#00855b', 'surface-container': '#f0eded', 'error': '#ba1a1a', 'background': '#fcf9f8', 'primary-container': '#d04050', 'surface-container-lowest': '#ffffff', 'surface-dim': '#dcd9d9', 'surface-container-high': '#eae7e7', 'on-tertiary-container': '#f5fff6', 'on-tertiary-fixed-variant': '#005236', 'secondary': '#625e59', 'tertiary-fixed': '#6ffbbe', 'primary': '#ae263a', 'outline-variant': '#e0bfbf', 'surface-container-highest': '#e4e2e1', 'on-secondary-container': '#66625d', 'outline': '#8c7070', 'on-secondary-fixed': '#1e1b18', 'secondary-fixed-dim': '#cbc5c0', 'secondary-container': '#e5dfd9', 'surface-variant': '#e4e2e1', 'tertiary': '#006947', 'on-surface-variant': '#594141', 'inverse-surface': '#303030', 'surface-container-low': '#f6f3f2', 'on-primary-fixed-variant': '#8f0b27', 'primary-fixed-dim': '#ffb3b5', 'secondary-fixed': '#e8e1dc', 'surface-tint': '#b1293c' }, borderRadius: { 'DEFAULT': '1rem', 'lg': '2rem', 'xl': '3rem', 'full': '9999px' }, spacing: { 'margin-md': '2rem', 'space-sm': '0.5rem', 'gutter': '1rem', 'margin': '1rem', 'margin-lg': '3rem', 'gutter-lg': '2rem', 'gutter-md': '1.5rem', 'space-xl': '2.25rem', 'space-xs': '0.25rem', 'space-md': '1rem', 'space-lg': '1.5rem' }, fontFamily: { 'body-md': ['Plus Jakarta Sans'], 'body-lg': ['Plus Jakarta Sans'], 'headline-sm': ['Plus Jakarta Sans'], 'headline-md': ['Plus Jakarta Sans'], 'headline-lg-mobile': ['Plus Jakarta Sans'], 'label-lg': ['Inter'], 'headline-lg': ['Plus Jakarta Sans'], 'body-sm': ['Plus Jakarta Sans'], 'headline-xl-mobile': ['Plus Jakarta Sans'], 'headline-xl': ['Plus Jakarta Sans'], 'label-sm': ['Inter'], 'label-md': ['Inter'] }, fontSize: { 'body-md': ['15px', { lineHeight: '22px', fontWeight: '400' }], 'body-lg': ['17px', { lineHeight: '26px', fontWeight: '400' }], 'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.005em', fontWeight: '600' }], 'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '600' }], 'headline-lg-mobile': ['24px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '700' }], 'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.01em', fontWeight: '600' }], 'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.015em', fontWeight: '700' }], 'body-sm': ['13px', { lineHeight: '18px', fontWeight: '400' }], 'headline-xl-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.02em', fontWeight: '700' }], 'headline-xl': ['40px', { lineHeight: '48px', letterSpacing: '-0.02em', fontWeight: '700' }], 'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.03em', fontWeight: '500' }], 'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.02em', fontWeight: '600' }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col md:flex-row"><aside class="hidden md:flex md:w-[280px] md:flex-col md:fixed md:inset-y-0 z-40 bg-surface/90 backdrop-blur-xl justify-between p-gutter-md"><div class="flex flex-col gap-gutter-md"><div class="flex items-center gap-space-sm px-space-xs"><img alt="Coy Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDijKl5JFSt7ouQ29WwEbrtAUhCNg8avYk5vrC4DbHR_sHUXepIrM8uMVg8jZirFBbcG7prTMg7f6kKl9bESGSEYbtrOHrgpTLfcgBEcrjDg9ckOr_HHdqFecT1_CwQ_azAlmGxjk9eaYo4G2LwRXNsqLktvcVGb1pBR-s1fbq4gakMnwgS9BrLIjGmoy6BGnMRU3ueDBUQB3WuSvlSgBSETjp3cJp-_caCLIu-lrfitg"/><span class="font-headline-md text-headline-md tracking-tight text-on-surface">Coy</span></div><nav class="flex flex-col gap-space-xs mt-space-md" data-active-classes="bg-surface-container-high text-primary font-headline-sm shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant font-label-lg text-label-lg transition-all hover:bg-surface-container-low hover:text-on-surface" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span>Home</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg transition-all bg-surface-container-high text-primary font-headline-sm shadow-[0_1px_8px_rgba(0,0,0,0.04)]" data-path="discover" href="#"><span class="material-symbols-outlined text-[24px]">explore</span><span>Discover</span></a><a class="flex items-center justify-between px-space-md py-space-sm rounded-lg text-on-surface-variant font-label-lg text-label-lg transition-all hover:bg-surface-container-low hover:text-on-surface" data-path="matches" href="#"><div class="flex items-center gap-space-md"><span class="material-symbols-outlined text-[24px]">favorite</span><span>Matches</span></div><span class="w-2.5 h-2.5 rounded-full bg-primary ring-2 ring-surface"></span></a></nav></div><div class="flex items-center justify-between p-space-sm rounded-lg bg-surface-container-low"><div class="flex items-center gap-space-sm"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs3hCmMGryiqFLvaMLCVCxQoKEMjWmQrqXKEAVFh3Gal_g7vQK_b6CNVG3_S0G6Pml9E8p8bvndzeBRO75_L7L_TMgonWoQa8TzYgVvJquWZb7OARs3JQmyrcQ_AqXK66iGgBTLcqTqiKOA0sSrYGZ7dQR-fppoqogWQYBXIre0edJfQv3MYle_k9bo56S4Ay1TMbxP0nk_HMad4fnr_vOuhI6KjQn4vWpaB-Vyn_K"/><div class="flex flex-col"><span class="font-headline-sm text-body-sm font-semibold text-on-surface">My Account</span><span class="font-label-sm text-label-sm text-on-surface-variant">Active Now</span></div></div><button class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all"><span class="material-symbols-outlined text-[20px]">tune</span></button></div></aside><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe md:hidden"><div class="h-16 px-gutter flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="Coy Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDijKl5JFSt7ouQ29WwEbrtAUhCNg8avYk5vrC4DbHR_sHUXepIrM8uMVg8jZirFBbcG7prTMg7f6kKl9bESGSEYbtrOHrgpTLfcgBEcrjDg9ckOr_HHdqFecT1_CwQ_azAlmGxjk9eaYo4G2LwRXNsqLktvcVGb1pBR-s1fbq4gakMnwgS9BrLIjGmoy6BGnMRU3ueDBUQB3WuSvlSgBSETjp3cJp-_caCLIu-lrfitg"/><span class="font-headline-md text-headline-md tracking-tight text-on-surface">Coy</span></div><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface">Discover</span></div><div class="flex items-center gap-space-xs"><button aria-label="Filter preferences" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container transition-all" type="button"><span class="material-symbols-outlined text-[24px]">tune</span></button><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCs3hCmMGryiqFLvaMLCVCxQoKEMjWmQrqXKEAVFh3Gal_g7vQK_b6CNVG3_S0G6Pml9E8p8bvndzeBRO75_L7L_TMgonWoQa8TzYgVvJquWZb7OARs3JQmyrcQ_AqXK66iGgBTLcqTqiKOA0sSrYGZ7dQR-fppoqogWQYBXIre0edJfQv3MYle_k9bo56S4Ay1TMbxP0nk_HMad4fnr_vOuhI6KjQn4vWpaB-Vyn_K"/></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 md:pt-0 md:pb-0 md:pl-[280px] bg-surface min-h-screen"><div class="flex flex-col w-full px-gutter pb-space-xl">
+<!-- Interactive State Selector Bar -->
+<div class="w-full flex flex-col gap-space-xs mt-space-sm mb-space-md">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-body-sm text-on-surface flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+        Motion &amp; Gesture Explorer
+      </span>
+<span class="font-label-sm text-label-sm px-space-sm py-0.5 rounded-full bg-surface-container-high text-on-surface-variant transition-colors" id="physics-pill">
+        Rot: +11.5° | Vel: 1.4x
+      </span>
+</div>
+<!-- State Pills Tab Selector -->
+<div class="w-full overflow-x-auto no-scrollbar py-space-xs">
+<div class="flex items-center gap-space-xs p-1 rounded-full bg-surface-container w-max">
+<button class="state-tab-btn flex items-center gap-1.5 px-space-md py-1.5 rounded-full font-label-md text-label-md transition-all bg-primary-container text-on-primary shadow-sm" data-state="like" onclick="setSwipeState('like')" type="button">
+<span class="material-symbols-outlined text-[16px]">favorite</span>
+          Swipe Like
+        </button>
+<button class="state-tab-btn flex items-center gap-1.5 px-space-md py-1.5 rounded-full font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface" data-state="pass" onclick="setSwipeState('pass')" type="button">
+<span class="material-symbols-outlined text-[16px]">close</span>
+          Swipe Pass
+        </button>
+<button class="state-tab-btn flex items-center gap-1.5 px-space-md py-1.5 rounded-full font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface" data-state="default" onclick="setSwipeState('default')" type="button">
+<span class="material-symbols-outlined text-[16px]">pan_tool</span>
+          Free Drag
+        </button>
+<button class="state-tab-btn flex items-center gap-1.5 px-space-md py-1.5 rounded-full font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface" data-state="skeleton" onclick="setSwipeState('skeleton')" type="button">
+<span class="material-symbols-outlined text-[16px]">hourglass_top</span>
+          Skeleton Feed
+        </button>
+</div>
+</div>
+</div>
+<!-- Interactive Gesture Stage -->
+<div class="relative w-full max-w-[440px] mx-auto min-h-[570px] flex items-center justify-center select-none overflow-visible">
+<!-- Ambient Gesture Velocity Trail Overlay -->
+<div class="absolute -inset-4 rounded-3xl opacity-20 transition-all duration-300 pointer-events-none bg-primary blur-2xl" id="velocity-aura"></div>
+<!-- UNDER CARD (Next Profile: Kabir, 24) -->
+<div class="absolute inset-0 w-full h-full rounded-[28px] bg-surface-container-lowest shadow-md overflow-hidden transition-all duration-300 transform scale-[0.95] translate-y-3 pointer-events-none" id="under-card">
+<div class="relative w-full h-full flex flex-col justify-end p-space-md text-on-primary">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Portrait of Kabir, a handsome 24-year-old product designer wearing a stylish forest green overshirt and round tortoiseshell glasses, smiling outdoors on a sun-drenched balcony filled with terracotta planters." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvdDZnBqUfaF1inSilgWAkVnBQZZOVWYHKJ2vHOqIpy2P28jbkT1WynmqjjNF6w1pw9rpbIxvvyzYtLZw41HL4_Wos8JJhphflIP7sN__TtfLQg1nGExj_IKci6_V-YWeRnCfJNgkygLQ5dj2C0GGg-LSq6q8VafQfchX87zxzkHxMkn9TGKLw564QCPLsOBKd5Q8q5VvsZtLATvQUWtMuyTidFNntjd97ircXvMVt"/>
+<!-- Top pagination pills -->
+<div class="absolute top-space-md inset-x-space-md flex gap-1.5 z-10">
+<div class="h-1 flex-1 rounded-full bg-surface/90"></div>
+<div class="h-1 flex-1 rounded-full bg-surface/40"></div>
+<div class="h-1 flex-1 rounded-full bg-surface/40"></div>
+</div>
+<!-- Scrim -->
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/30 to-transparent"></div>
+<!-- Bio Details Preview -->
+<div class="relative z-10 flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-on-primary font-bold">Kabir, 24</span>
+<span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-tertiary-container text-on-tertiary-container">
+<span class="material-symbols-outlined text-[13px]">check</span>
+</span>
+</div>
+<p class="font-body-sm text-body-sm text-surface-container-low flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">work</span> Product Designer • Studio K
+          </p>
+<div class="flex flex-wrap gap-1.5 mt-space-xs">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/25 backdrop-blur-md text-on-primary font-label-sm text-label-sm">Architecture Walks</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/25 backdrop-blur-md text-on-primary font-label-sm text-label-sm">Espresso Pulls</span>
+</div>
+</div>
+</div>
+</div>
+<!-- SKELETON FEED CARD (Switched via state) -->
+<div class="absolute inset-0 w-full h-full rounded-[28px] bg-surface-container-lowest shadow-lg overflow-hidden hidden flex-col p-space-md justify-between z-30" id="skeleton-card">
+<div class="w-full flex flex-col gap-space-sm">
+<div class="flex gap-1.5 w-full">
+<div class="h-1 flex-1 rounded-full bg-surface-container-highest animate-pulse"></div>
+<div class="h-1 flex-1 rounded-full bg-surface-container-highest animate-pulse"></div>
+<div class="h-1 flex-1 rounded-full bg-surface-container-highest animate-pulse"></div>
+</div>
+<div class="w-full h-72 rounded-2xl bg-surface-container-high animate-pulse flex items-center justify-center">
+<div class="flex flex-col items-center gap-2 text-on-surface-variant/40">
+<span class="material-symbols-outlined text-4xl animate-bounce">satellite_alt</span>
+<span class="font-label-sm text-label-sm">Curating nearby frequencies...</span>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="h-7 w-3/5 rounded-full bg-surface-container-highest animate-pulse"></div>
+<div class="h-4 w-4/5 rounded-full bg-surface-container animate-pulse"></div>
+<div class="flex gap-2 mt-space-xs">
+<div class="h-7 w-24 rounded-full bg-surface-container-high animate-pulse"></div>
+<div class="h-7 w-20 rounded-full bg-surface-container-high animate-pulse"></div>
+</div>
+</div>
+</div>
+<!-- ACTIVE SWIPE CARD (Ananya, 23) -->
+<div class="relative w-full h-full min-h-[570px] rounded-[28px] bg-surface-container-lowest shadow-xl overflow-hidden cursor-grab active:cursor-grabbing transition-transform duration-200 ease-out z-20" id="active-card" style="transform: translate(46px, -12px) rotate(11deg);">
+<!-- Photo Layer -->
+<img class="absolute inset-0 w-full h-full object-cover pointer-events-none" data-alt="Portrait of Ananya, an energetic 23-year-old woman with warm eyes and a radiant laughing smile, wearing a terracotta ribbed sweater in an artisan coffee shop filled with warm wood textures and sunlit greenery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLc1RF0Svw1cuMm3m61sY4s6RXUU8tEHHT-Rku7EMEGoELDZw2HK1eLmp_QJoWvN02vyavKrzrQJO0Typqgtc1DviOgbmvifNZMRI9O4o0yQOOxhvMdNsiubHP4R0bMBv4DDiitIgcQ90U6G-uWsJcfLcfQQd-voTutWlaR-TJ-J72b21ydCRbTwzfFOLMc1gbsucwRFpUrUOwujk7S5269xznv6sTHQb_z_jayZma"/>
+<!-- Top Scrim & Pagination Indicators -->
+<div class="absolute top-0 inset-x-0 h-24 bg-gradient-to-b from-on-surface/60 to-transparent pointer-events-none"></div>
+<div class="absolute top-space-md inset-x-space-md flex items-center justify-between z-20">
+<div class="flex gap-1.5 flex-1 pr-space-md">
+<div class="h-1 flex-1 rounded-full bg-surface shadow-sm"></div>
+<div class="h-1 flex-1 rounded-full bg-surface/50"></div>
+<div class="h-1 flex-1 rounded-full bg-surface/50"></div>
+<div class="h-1 flex-1 rounded-full bg-surface/50"></div>
+</div>
+<div class="px-2.5 py-1 rounded-full bg-on-surface/40 backdrop-blur-md text-surface font-label-sm text-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">photo_camera</span>
+          1/4
+        </div>
+</div>
+<!-- STAMP BADGE: LIKE (Coral/Emerald themed glow) -->
+<div class="absolute top-12 left-6 z-30 transition-all duration-200 transform -rotate-12 pointer-events-none scale-100 opacity-100" id="stamp-like">
+<div class="px-5 py-2 rounded-2xl bg-surface-container-lowest/90 backdrop-blur-md shadow-lg shadow-primary/20 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[28px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+<span class="font-headline-lg-mobile text-headline-sm text-primary font-black tracking-widest uppercase">LIKE</span>
+</div>
+</div>
+<!-- STAMP BADGE: PASS (Muted Charcoal/Rose Slate) -->
+<div class="absolute top-12 right-6 z-30 transition-all duration-200 transform rotate-12 pointer-events-none scale-90 opacity-0" id="stamp-pass">
+<div class="px-5 py-2 rounded-2xl bg-surface-container-lowest/90 backdrop-blur-md shadow-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[28px]">close</span>
+<span class="font-headline-lg-mobile text-headline-sm text-secondary font-black tracking-widest uppercase">PASS</span>
+</div>
+</div>
+<!-- Bottom Card Details Scrim -->
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/90 via-on-surface/35 to-transparent pointer-events-none"></div>
+<!-- Profile Bio Overlay & Prompt Teaser -->
+<div class="absolute bottom-0 inset-x-0 p-space-md flex flex-col gap-space-xs text-on-primary z-20 pointer-events-none">
+<!-- Live Velocity / Physics HUD Pill -->
+<div class="self-start px-2 py-0.5 rounded-full bg-on-surface/50 backdrop-blur-sm text-surface-container-low font-label-sm text-label-sm flex items-center gap-1 mb-space-xs">
+<span class="material-symbols-outlined text-[13px] text-tertiary-fixed-dim animate-pulse">speed</span>
+          Swipe velocity: <strong class="text-on-primary" id="hud-velocity">1.4 m/s</strong>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-primary">Ananya, 23</h1>
+<span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-tertiary-container text-on-tertiary-container">
+<span class="material-symbols-outlined text-[13px]">verified</span>
+</span>
+</div>
+<span class="px-space-sm py-1 rounded-full bg-surface-container-lowest/20 backdrop-blur-md font-label-sm text-label-sm text-on-primary flex items-center gap-1">
+<span class="material-symbols-outlined text-[13px]">near_me</span> 2 km
+          </span>
+</div>
+<p class="font-body-sm text-body-sm text-surface-container-low flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[15px]">school</span> Cognitive Neuroscience • NYU
+        </p>
+<!-- Curated Micro Prompt Highlight -->
+<div class="mt-space-xs p-space-sm rounded-xl bg-surface-container-lowest/15 backdrop-blur-md">
+<p class="font-label-sm text-label-sm text-inverse-primary uppercase tracking-wider font-semibold">The easiest way to my heart</p>
+<p class="font-body-sm text-body-sm text-on-primary mt-0.5 font-medium">"Debating film scores over iced cinnamon lattes until closing."</p>
+</div>
+<!-- Interest Tags -->
+<div class="flex flex-wrap gap-1.5 mt-space-xs">
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/25 backdrop-blur-md text-on-primary font-label-sm text-label-sm">Indie Cinema</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/25 backdrop-blur-md text-on-primary font-label-sm text-label-sm">Third Wave Coffee</span>
+<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/25 backdrop-blur-md text-on-primary font-label-sm text-label-sm">Analog Synth</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Micro Gesture Prompt Banner -->
+<div class="w-full flex items-center justify-center gap-space-xs mt-space-md text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] animate-pulse text-primary">swipe</span>
+<span class="font-body-sm text-body-sm" id="drag-helper-text">
+      Drag card left to Pass, right to Like, or tap states above
+    </span>
+</div>
+<!-- Tactile Bottom Action Bar Deck -->
+<div class="flex items-center justify-center gap-space-md mt-space-lg">
+<!-- Rewind -->
+<button aria-label="Undo action" class="w-12 h-12 rounded-full bg-surface-container-lowest shadow-md flex items-center justify-center text-on-surface-variant hover:text-on-surface active:scale-95 transition-all" onclick="resetActiveCard()" type="button">
+<span class="material-symbols-outlined text-[22px]">replay</span>
+</button>
+<!-- Pass -->
+<button aria-label="Pass profile" class="w-14 h-14 rounded-full bg-surface-container-lowest shadow-md flex items-center justify-center text-secondary active:scale-90 transition-all hover:bg-surface-container" id="btn-action-pass" onclick="triggerPassAction()" type="button">
+<span class="material-symbols-outlined text-[30px]">close</span>
+</button>
+<!-- Compliment / Super -->
+<button aria-label="Send Compliment" class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-fixed shadow-sm flex items-center justify-center active:scale-95 transition-all" onclick="triggerCompliment()" type="button">
+<span class="material-symbols-outlined text-[22px]">star</span>
+</button>
+<!-- Like -->
+<button aria-label="Like profile" class="w-16 h-16 rounded-full bg-primary-container text-on-primary shadow-lg shadow-primary/30 flex items-center justify-center active:scale-90 transition-all hover:brightness-105" id="btn-action-like" onclick="triggerLikeAction()" type="button">
+<span class="material-symbols-outlined text-[34px]" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</button>
+<!-- Chat Prompt / Direct Note -->
+<button aria-label="Attach note" class="w-12 h-12 rounded-full bg-surface-container-lowest shadow-md flex items-center justify-center text-on-surface-variant hover:text-on-surface active:scale-95 transition-all" onclick="triggerNoteSheet()" type="button">
+<span class="material-symbols-outlined text-[22px]">edit_note</span>
+</button>
+</div>
+<!-- Motion Architecture Insights (Tactile Design Specs) -->
+<div class="w-full mt-space-xl p-space-md rounded-2xl bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-headline-sm text-body-sm text-on-surface flex items-center gap-1.5 font-semibold">
+<span class="material-symbols-outlined text-[18px] text-tertiary">tune</span>
+        Spring Physics Spec
+      </span>
+<span class="font-label-sm text-label-sm text-tertiary-container bg-on-tertiary-container px-2 py-0.5 rounded-full font-medium">Active Model</span>
+</div>
+<div class="grid grid-cols-2 gap-space-sm mt-space-xs">
+<div class="p-space-sm rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Stiffness (k)</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">280 N/m</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Snappy rebound</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-lowest shadow-sm flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Damping (ζ)</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-bold">0.82</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">Critically dampened</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-space-xs">
+      Angular tilt scales dynamically proportional to distance from center: <em>θ = (Δx / width) × 24°</em>, unlocking instant cognitive feedback without visual jitter.
+    </p>
+</div>
+</div>
+<script>
+  (function() {
+    const card = document.getElementById('active-card');
+    const underCard = document.getElementById('under-card');
+    const skeletonCard = document.getElementById('skeleton-card');
+    const stampLike = document.getElementById('stamp-like');
+    const stampPass = document.getElementById('stamp-pass');
+    const physicsPill = document.getElementById('physics-pill');
+    const velocityAura = document.getElementById('velocity-aura');
+    const hudVelocity = document.getElementById('hud-velocity');
+    const tabButtons = document.querySelectorAll('.state-tab-btn');
+
+    let isDragging = false;
+    let startX = 0;
+    let startY = 0;
+    let currentX = 0;
+    let currentY = 0;
+
+    function updateTabs(activeState) {
+      tabButtons.forEach(btn => {
+        const state = btn.getAttribute('data-state');
+        if (state === activeState) {
+          btn.className = "state-tab-btn flex items-center gap-1.5 px-space-md py-1.5 rounded-full font-label-md text-label-md transition-all bg-primary-container text-on-primary shadow-sm";
+        } else {
+          btn.className = "state-tab-btn flex items-center gap-1.5 px-space-md py-1.5 rounded-full font-label-md text-label-md transition-all text-on-surface-variant hover:text-on-surface";
+        }
+      });
+    }
+
+    window.setSwipeState = function(state) {
+      updateTabs(state);
+      skeletonCard.classList.add('hidden');
+      card.classList.remove('hidden');
+
+      if (state === 'like') {
+        card.style.transition = 'transform 0.4s cubic-bezier(0.2, 0.9, 0.3, 1)';
+        card.style.transform = 'translate(68px, -16px) rotate(12.5deg)';
+        stampLike.style.opacity = '1';
+        stampLike.style.transform = 'rotate(-12deg) scale(1)';
+        stampPass.style.opacity = '0';
+        stampPass.style.transform = 'rotate(12deg) scale(0.8)';
+        
+        underCard.style.transform = 'scale(0.98) translateY(6px)';
+        velocityAura.style.backgroundColor = 'var(--tw-colors-primary, #d04050)';
+        velocityAura.style.opacity = '0.35';
+        physicsPill.textContent = 'Rot: +12.5° | LIKE Trigger';
+        hudVelocity.textContent = '1.8 m/s';
+      } else if (state === 'pass') {
+        card.style.transition = 'transform 0.4s cubic-bezier(0.2, 0.9, 0.3, 1)';
+        card.style.transform = 'translate(-68px, -16px) rotate(-12.5deg)';
+        stampPass.style.opacity = '1';
+        stampPass.style.transform = 'rotate(12deg) scale(1)';
+        stampLike.style.opacity = '0';
+        stampLike.style.transform = 'rotate(-12deg) scale(0.8)';
+
+        underCard.style.transform = 'scale(0.98) translateY(6px)';
+        velocityAura.style.backgroundColor = 'var(--tw-colors-secondary, #625e59)';
+        velocityAura.style.opacity = '0.25';
+        physicsPill.textContent = 'Rot: -12.5° | PASS Trigger';
+        hudVelocity.textContent = '1.6 m/s';
+      } else if (state === 'default') {
+        card.style.transition = 'transform 0.3s ease';
+        card.style.transform = 'translate(0px, 0px) rotate(0deg)';
+        stampLike.style.opacity = '0';
+        stampPass.style.opacity = '0';
+        underCard.style.transform = 'scale(0.95) translateY(12px)';
+        velocityAura.style.opacity = '0';
+        physicsPill.textContent = 'Rot: 0° | Idle Drag';
+        hudVelocity.textContent = '0.0 m/s';
+      } else if (state === 'skeleton') {
+        card.classList.add('hidden');
+        skeletonCard.classList.remove('hidden');
+        velocityAura.style.opacity = '0';
+        physicsPill.textContent = 'Network: Loading Profile Feed...';
+      }
+    };
+
+    window.resetActiveCard = function() {
+      setSwipeState('default');
+    };
+
+    window.triggerLikeAction = function() {
+      setSwipeState('like');
+      setTimeout(() => {
+        card.style.transition = 'transform 0.35s ease-in, opacity 0.3s';
+        card.style.transform = 'translate(360px, 40px) rotate(28deg)';
+        card.style.opacity = '0';
+        underCard.style.transform = 'scale(1) translateY(0px)';
+        
+        setTimeout(() => {
+          card.style.transition = 'none';
+          card.style.transform = 'translate(0, 0) rotate(0)';
+          card.style.opacity = '1';
+          setSwipeState('default');
+        }, 600);
+      }, 250);
+    };
+
+    window.triggerPassAction = function() {
+      setSwipeState('pass');
+      setTimeout(() => {
+        card.style.transition = 'transform 0.35s ease-in, opacity 0.3s';
+        card.style.transform = 'translate(-360px, 40px) rotate(-28deg)';
+        card.style.opacity = '0';
+        underCard.style.transform = 'scale(1) translateY(0px)';
+        
+        setTimeout(() => {
+          card.style.transition = 'none';
+          card.style.transform = 'translate(0, 0) rotate(0)';
+          card.style.opacity = '1';
+          setSwipeState('default');
+        }, 600);
+      }, 250);
+    };
+
+    window.triggerCompliment = function() {
+      const helper = document.getElementById('drag-helper-text');
+      helper.textContent = 'Compliment sent! "Debating film scores..." was highlighted.';
+      helper.classList.add('text-primary', 'font-semibold');
+      setTimeout(() => {
+        helper.textContent = 'Drag card left to Pass, right to Like, or tap states above';
+        helper.classList.remove('text-primary', 'font-semibold');
+      }, 2400);
+    };
+
+    window.triggerNoteSheet = function() {
+      const helper = document.getElementById('drag-helper-text');
+      helper.textContent = 'Opened curated icebreaker note to Ananya ✍️';
+      setTimeout(() => {
+        helper.textContent = 'Drag card left to Pass, right to Like, or tap states above';
+      }, 2000);
+    };
+
+    // Touch & Pointer Drag Interactions
+    function onPointerDown(e) {
+      if (skeletonCard.offsetParent !== null) return;
+      isDragging = true;
+      startX = e.clientX || (e.touches && e.touches[0].clientX);
+      startY = e.clientY || (e.touches && e.touches[0].clientY);
+      card.style.transition = 'none';
+    }
+
+    function onPointerMove(e) {
+      if (!isDragging) return;
+      currentX = (e.clientX || (e.touches && e.touches[0].clientX)) - startX;
+      currentY = (e.clientY || (e.touches && e.touches[0].clientY)) - startY;
+
+      const rotation = (currentX / 280) * 18;
+      card.style.transform = `translate(${currentX}px, ${currentY}px) rotate(${rotation}deg)`;
+
+      const progress = Math.min(Math.abs(currentX) / 100, 1);
+      const underScale = 0.95 + (progress * 0.04);
+      const underTranslate = 12 - (progress * 8);
+      underCard.style.transform = `scale(${underScale}) translateY(${underTranslate}px)`;
+
+      if (currentX > 20) {
+        stampLike.style.opacity = progress.toString();
+        stampLike.style.transform = `rotate(-12deg) scale(${0.8 + progress * 0.2})`;
+        stampPass.style.opacity = '0';
+        velocityAura.style.backgroundColor = 'var(--tw-colors-primary, #d04050)';
+        velocityAura.style.opacity = (progress * 0.3).toString();
+      } else if (currentX < -20) {
+        stampPass.style.opacity = progress.toString();
+        stampPass.style.transform = `rotate(12deg) scale(${0.8 + progress * 0.2})`;
+        stampLike.style.opacity = '0';
+        velocityAura.style.backgroundColor = 'var(--tw-colors-secondary, #625e59)';
+        velocityAura.style.opacity = (progress * 0.25).toString();
+      } else {
+        stampLike.style.opacity = '0';
+        stampPass.style.opacity = '0';
+        velocityAura.style.opacity = '0';
+      }
+
+      physicsPill.textContent = `Rot: ${rotation.toFixed(1)}° | Δx: ${Math.round(currentX)}px`;
+      hudVelocity.textContent = `${(Math.abs(currentX) / 60).toFixed(1)} m/s`;
+    }
+
+    function onPointerUp() {
+      if (!isDragging) return;
+      isDragging = false;
+      card.style.transition = 'transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275)';
+
+      if (currentX > 90) {
+        triggerLikeAction();
+      } else if (currentX < -90) {
+        triggerPassAction();
+      } else {
+        setSwipeState('default');
+      }
+      currentX = 0;
+      currentY = 0;
+    }
+
+    card.addEventListener('mousedown', onPointerDown);
+    window.addEventListener('mousemove', onPointerMove);
+    window.addEventListener('mouseup', onPointerUp);
+
+    card.addEventListener('touchstart', onPointerDown, { passive: true });
+    window.addEventListener('touchmove', onPointerMove, { passive: true });
+    window.addEventListener('touchend', onPointerUp);
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/85 backdrop-blur-xl shadow-[0_-2px_12px_rgba(0,0,0,0.03)] md:hidden" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-16 px-gutter"><a class="flex flex-col items-center justify-center gap-space-xs min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="home" href="#"><span class="material-symbols-outlined text-[24px]">home</span><span class="font-label-sm text-label-sm">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs min-w-[56px] min-h-[44px] transition-colors text-primary font-bold" data-path="discover" href="#"><span class="material-symbols-outlined text-[24px]">explore</span><span class="font-label-sm text-label-sm">Discover</span></a><a class="relative flex flex-col items-center justify-center gap-space-xs min-w-[56px] min-h-[44px] text-on-surface-variant transition-colors hover:text-on-surface" data-path="matches" href="#"><div class="relative flex items-center justify-center"><span class="material-symbols-outlined text-[24px]">favorite</span><span class="absolute -top-0.5 -right-1 w-2 h-2 rounded-full bg-primary ring-2 ring-surface"></span></div><span class="font-label-sm text-label-sm">Matches</span></a></div></nav></body></html>
